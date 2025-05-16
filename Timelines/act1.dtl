@@ -7,4 +7,5 @@ TestNPC: What is your favorite color?
 	[signal arg="red"]
 - Blue
 	[signal arg="blue"]
+[signal arg="example"]
 jump act2/

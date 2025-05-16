@@ -13,11 +13,18 @@ func _signal(argument: String):
 		"saveGame":
 			Dialogic.Save.save()
 		"loadGame":
-				Dialogic.Save.load()
+			Dialogic.Save.load()
 		"exitGame":
 			get_tree().quit()
 		"red":
 			print("red")
 		"blue":
 			print("blue")
+		"example":
+			_example()
+	pass
+
+func _example():
+	print("Example")
+	#Dialogic.VAR.playerName = "Bob"
 	pass

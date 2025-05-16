@@ -1,6 +1,7 @@
 Clementine: Saving game...
 [signal arg="saveGame"]
 TestNPC: This is act 2.
+TestNPC: Nice to see you again, {playerName}
 TestNPC: This is some dialogue.
 TestNPC: End of act 2.
 jump act3/
