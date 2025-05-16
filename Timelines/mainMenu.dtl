@@ -1,5 +1,7 @@
 - Continue
 	[signal arg="loadGame"]
+	Clementine: No save file found...
+	jump 
 - New Game
 	jump act1/
 - Exit Game
