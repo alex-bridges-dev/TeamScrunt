@@ -1,0 +1,5 @@
+Clementine: Saving game...
+[signal arg="saveGame"]
+TestNPC: This is act 2.
+TestNPC: End of act 2.
+jump act3/

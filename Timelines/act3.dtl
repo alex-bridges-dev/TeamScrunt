@@ -1,0 +1,4 @@
+TestNPC: This is act 3.
+TestNPC: End of act 3.
+TestNPC: The end.
+[signal arg="exitGame"]

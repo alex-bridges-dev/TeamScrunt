@@ -1,0 +1,9 @@
+TestNPC: Hello, what is your name?
+[text_input text="" var="playerName" allow_empty="true"]
+Clementine: Clementine will remember your name...
+TestNPC: What is your favorite color?
+- Red
+	[signal arg="red"]
+- Blue
+	[signal arg="blue"]
+jump act2/
