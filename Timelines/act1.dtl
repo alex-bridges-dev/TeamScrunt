@@ -1,11 +1,14 @@
-TestNPC: Hello, what is your name?
+[background arg="res://Background Images/maxresdefault.jpg" fade="0.5" transition="Push Right"]
+TestNPC: Where's my pizza, you were supposed to be here at {deliveryDueTime}
 [text_input text="" var="playerName" allow_empty="true"]
-Clementine: Clementine will remember your name...
+Clementine: The customer didn't like that...
 TestNPC: Moving on...
 TestNPC: What is your favorite color?
-- Red
+- Fuck you, that's none of your business...
 	[signal arg="red"]
-- Blue
+- How sweet of you to ask!
 	[signal arg="blue"]
+- I'm not telling you that, it's private.
+	[signal arg="red"]
 [signal arg="example"]
 jump act2/

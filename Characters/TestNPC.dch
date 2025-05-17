@@ -8,12 +8,22 @@
 "sound_moods": {},
 "style": "Character_Style"
 },
-&"default_portrait": "",
+&"default_portrait": "monkey",
 &"description": "",
 &"display_name": "TestNPC",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
-&"portraits": {},
+&"portraits": {
+"monkey": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/number one customer.PNG\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
 &"scale": 1.0
 }
