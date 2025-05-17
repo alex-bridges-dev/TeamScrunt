@@ -1,5 +1,4 @@
-[background arg="res://Background Images/maxresdefault.jpg" fade="0.5" transition="Push Right"]
-TestNPC: Where's my pizza, you were supposed to be here at {deliveryDueTime}
+TestNPC: Where's my pizza, you were supposed to be here at 6\:00!!!
 [text_input text="" var="playerName" allow_empty="true"]
 Clementine: The customer didn't like that...
 TestNPC: Moving on...
