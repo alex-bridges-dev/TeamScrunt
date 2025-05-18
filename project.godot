@@ -33,7 +33,7 @@ directories/dtl_directory={
 "act3": "res://Timelines/act3.dtl",
 "mainMenu": "res://Timelines/mainMenu.dtl"
 }
-layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres"]
+layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres", "res://Graph2D.tres"]
 layout/default_style="res://Styles/Clem_Style.tres"
 glossary/default_case_sensitive=true
 variables={

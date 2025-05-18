@@ -1,3 +1,5 @@
+[signal arg="graph"]
+[wait_input]
 TestNPC: Where's my pizza, you were supposed to be here at 6\:00!!!
 [text_input text="" var="playerName" allow_empty="true"]
 Clementine: The customer didn't like that...
@@ -9,5 +11,7 @@ TestNPC: What is your favorite color?
 	[signal arg="blue"]
 - I'm not telling you that, it's private.
 	[signal arg="red"]
+TestNPC: Here's some random bullshit for you to look at\: 
+[signal arg="clearGraph"]
 [signal arg="example"]
 jump act2/
