@@ -1,17 +1,24 @@
-[signal arg="graph"]
-[wait_input]
-TestNPC: Where's my pizza, you were supposed to be here at 6\:00!!!
-[text_input text="" var="playerName" allow_empty="true"]
-Clementine: The customer didn't like that...
-TestNPC: Moving on...
-TestNPC: What is your favorite color?
-- Fuck you, that's none of your business...
-	[signal arg="red"]
-- How sweet of you to ask!
-	[signal arg="blue"]
-- I'm not telling you that, it's private.
-	[signal arg="red"]
-TestNPC: Here's some random bullshit for you to look at\: 
-[signal arg="clearGraph"]
-[signal arg="example"]
-jump act2/
+TestNPC: This is act 1.
+TestNPC: Where's my pizza? You were supposed to be here at 6\:00 !!!
+if {dial} < 3.0:
+	- red
+		[signal arg="red"]
+	- orange
+		[signal arg="orange"]
+	- yellow
+		[signal arg="yellow"]
+elif {dial} == 3.0:
+	- orange
+		[signal arg="orange"]
+	- yellow
+		[signal arg="yellow"]
+	- green
+		[signal arg="green"]
+elif {dial} > 3.0:
+	- yellow
+		[signal arg="yellow"]
+	- green
+		[signal arg="green"]
+	- blue
+		[signal arg = "blue"]
+[signal arg="nextInteraction"]

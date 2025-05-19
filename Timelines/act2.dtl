@@ -1,7 +1,24 @@
-Clementine: Saving game...
-[signal arg="saveGame"]
-"EK Test Character 01": This is act 2.
-TestNPC: Nice to see you again, {playerName}
-TestNPC: This is some dialogue.
-TestNPC: End of act 2.
-jump act3/
+TestNPC: This is act 2.
+TestNPC: Where's my pizza? You were supposed to be here at 6\:00 !!!
+if {dial} < 3.0:
+	- red
+		[signal arg="red"]
+	- orange
+		[signal arg="orange"]
+	- yellow
+		[signal arg="yellow"]
+elif {dial} == 3.0:
+	- orange
+		[signal arg="orange"]
+	- yellow
+		[signal arg="yellow"]
+	- green
+		[signal arg="green"]
+elif {dial} > 3.0:
+	- yellow
+		[signal arg="yellow"]
+	- green
+		[signal arg="green"]
+	- blue
+		[signal arg = "blue"]
+[signal arg="nextInteraction"]

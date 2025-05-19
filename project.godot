@@ -31,13 +31,19 @@ directories/dtl_directory={
 "act1": "res://Timelines/act1.dtl",
 "act2": "res://Timelines/act2.dtl",
 "act3": "res://Timelines/act3.dtl",
+"act4": "res://Timelines/act4.dtl",
+"act5": "res://Timelines/act5.dtl",
+"act6": "res://Timelines/act6.dtl",
+"act7": "res://Timelines/act7.dtl",
+"act8": "res://Timelines/act8.dtl",
 "mainMenu": "res://Timelines/mainMenu.dtl"
 }
 layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres", "res://Graph2D.tres"]
 layout/default_style="res://Styles/Clem_Style.tres"
 glossary/default_case_sensitive=true
 variables={
-"dial": 1.111,
+"dial": 3,
+"nextInteraction": 0,
 "playerName": "default"
 }
 extensions_folder="res://addons/dialogic_additions"

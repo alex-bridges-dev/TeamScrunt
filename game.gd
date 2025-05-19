@@ -1,5 +1,9 @@
 extends Node2D
 
+# An array of interactions. A 0 indicates that an interaction has not happened yet. 
+var interactions = [0,0,0,0,0,0,0,0]
+var numInteract = 1
+
 func _ready():
 	$Control/Graph2D.visible = false
 	Dialogic.signal_event.connect(_signal)
@@ -9,7 +13,11 @@ func _ready():
 func _process(delta):
 	pass
 
+
+# Signals a function call or set of operations based on a given string.
+# This is connected to the "Signal" timeline entry within the Dialogic plug-in.
 func _signal(argument: String):
+	var colorVal = 3
 	match argument:
 		"saveGame":
 			Dialogic.Save.save()
@@ -18,19 +26,25 @@ func _signal(argument: String):
 		"exitGame":
 			get_tree().quit()
 		"red":
-			print("red")
+			colorVal = 1
+			_updateDial(colorVal)
 		"orange":
-			print("orange")
+			colorVal = 2
+			_updateDial(colorVal)
 		"yellow":
-			print("yellow")
+			colorVal = 3
+			_updateDial(colorVal)
 		"green":
-			print("green")
+			colorVal = 4
+			_updateDial(colorVal)
 		"blue":
-			print("blue")
+			colorVal = 5
+			_updateDial(colorVal)
 		"purple":
-			print("purple")
-		"example":
-			_example()
+			colorVal = 6
+			_updateDial(colorVal)
+		"nextInteraction":
+			_nextInteraction()
 		"graph":
 			_drawGraph()
 		"clearGraph":
@@ -38,10 +52,68 @@ func _signal(argument: String):
 				$Control/Graph2D.remove_all()
 		pass
 
-func _example():
-	print("Example")
-	#Dialogic.VAR.playerName = "Bob"
+# Updates the postition of the dial based on the most recent player input. 
+func _updateDial(choice):
+	if(choice < Dialogic.VAR.dial):
+		Dialogic.VAR.dial -= 1
+	if(choice > Dialogic.VAR.dial):
+		Dialogic.VAR.dial += 1
+	print("DEBUG - Current dial: ")
+	print(Dialogic.VAR.dial)
+
+# Leads the player to the next character interaction at random. 
+# It will not visit the same interaction twice.
+func _nextInteraction():
+	interactions[0] = 1
+	if (numInteract >= 8):
+		print("endGame")
+		get_tree().quit()
+	var random = randi_range(1,8)
+	while (interactions[random - 1] != 0 && numInteract < 8):
+		random = randi_range(1,8)
+		print("generating new random number...")
+		print(random)
+	if (numInteract < 8):
+		print("random number:")
+		print(random)
+		match random:
+			1:
+				Dialogic.start_timeline("act1")
+				interactions[0] = 1
+				numInteract += 1
+			2:
+				Dialogic.start_timeline("act2")
+				interactions[1] = 1
+				numInteract += 1
+			3:
+				Dialogic.start_timeline("act3")
+				interactions[2] = 1
+				numInteract += 1
+			4:
+				Dialogic.start_timeline("act4")
+				interactions[3] = 1
+				numInteract += 1
+			5:
+				Dialogic.start_timeline("act5")
+				interactions[4] = 1
+				numInteract += 1
+			6:
+				Dialogic.start_timeline("act6")
+				interactions[5] = 1
+				numInteract += 1
+			7:
+				Dialogic.start_timeline("act7")
+				interactions[6] = 1
+				numInteract += 1
+			8:
+				Dialogic.start_timeline("act8")
+				interactions[7] = 1
+				numInteract += 1
+	print("Interactions: ")
+	print(numInteract)
 	pass
+
+# Draws a graph of the player's decisions throughout the story.
 func _drawGraph():
 	var my_plot = $Control/Graph2D.add_plot_item("Choices", Color.WHITE, 1.0)
 	for x in range(0, 11, 1):
