@@ -64,7 +64,6 @@ theme_override_constants/separation = 15
 
 [node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox"]
 unique_name_in_owner = true
-visible = false
 clip_children = 1
 layout_mode = 2
 size_flags_horizontal = 3
@@ -74,7 +73,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_dmg1w")
 
 [node name="PortraitBackgroundColor" type="ColorRect" parent="Anchor/Panel/HBox/PortraitPanel"]
 unique_name_in_owner = true
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
