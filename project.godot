@@ -24,6 +24,7 @@ Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
 directories/dch_directory={
 "Clementine": "res://Characters/Clementine.dch",
 "EK Test Character 01": "res://Characters/EK Test Character 01.dch",
+"Sweet Old Customer": "res://Characters/Sweet Old Customer.dch",
 "TestNPC": "res://Characters/TestNPC.dch",
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }

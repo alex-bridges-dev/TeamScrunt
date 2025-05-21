@@ -1,24 +1,116 @@
-TestNPC: This is act 1.
-TestNPC: Where's my pizza? You were supposed to be here at 6\:00 !!!
+"Sweet Old Customer": Hello there, dear!
+"Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
 if {dial} < 3.0:
-	- red
+	- You keep it.
 		[signal arg="red"]
-	- orange
+		"EK Test Character 01": You hold onto that, Ma'am.
+		Clementine: The customer loved that.
+		"Sweet Old Customer": That's so sweet of you! Are you sure?
+	- Don't worry about it.
 		[signal arg="orange"]
-	- yellow
+		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		Clementine: The customer is relieved.
+		"Sweet Old Customer": Of course, dear.
+	- That's okay...
 		[signal arg="yellow"]
+		"EK Test Character 01": Oh, that's alright...
+		Clementine: The customer is embarrassed.
+		"Sweet Old Customer": I am very, very sorry.
 elif {dial} == 3.0:
-	- orange
+	- Don't worry about it.
 		[signal arg="orange"]
-	- yellow
+		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		Clementine: The customer is relieved.
+		"Sweet Old Customer": Of course, dear.
+	- That's okay...
 		[signal arg="yellow"]
-	- green
+		"EK Test Character 01": Oh, that's alright...
+		Clementine: The customer is embarrassed.
+		"Sweet Old Customer": I am very, very sorry.
+	- ...Thanks.
 		[signal arg="green"]
+		"EK Test Character 01": Gee, thanks.
+		Clementine: The customer is embarrassed.
+		"Sweet Old Customer": I am very, very sorry.
 elif {dial} > 3.0:
-	- yellow
+	- That's okay...
 		[signal arg="yellow"]
-	- green
+		"EK Test Character 01": Oh, that's alright...
+		Clementine: The customer is embarrassed.
+		"Sweet Old Customer": I am very, very sorry.
+	- ...Thanks.
 		[signal arg="green"]
-	- blue
-		[signal arg = "blue"]
+		"EK Test Character 01": Gee, thanks.
+		Clementine: The customer is embarrassed.
+		"Sweet Old Customer": I am very, very sorry.
+	- I'm ruined!
+		[signal arg="blue"]
+		"EK Test Character 01": This is a disaster! I'M RUINED!!
+		Clementine: The customer is distraught.
+		"Sweet Old Customer": Oh, dear! Here, I think I have another dollar I can give you...
+if {dial} == 1.0:
+	- I insist.
+		[signal arg="red"]
+		"EK Test Character 01": I insist. Enjoy your pizza.
+		Clementine: You receive $0.
+	- Of course.
+		[signal arg="orange"]
+		"EK Test Character 01": Of course. Enjoy your pizza.
+		Clementine: You receive $0.
+	- On second thought...
+		[signal arg="yellow"]
+		"EK Test Character 01": On second thought, I really need the money.
+		Clementine: You receive $.
+elif {dial} == 2.0:
+	- Actually, you keep it.
+		[signal arg="red"]
+		"EK Test Character 01": On second thought, you keep it.
+		Clementine: You receive $0.
+	- Thanks again.
+		[signal arg="orange"]
+		"EK Test Character 01": Thanks again, Ma'am. Enjoy your pizza.
+		Clementine: You receive $.
+	- I'll make due...
+		[signal arg="yellow"]
+		"EK Test Character 01": I'll make due...somehow.
+		Clementine: You receive $.
+elif {dial} == 3.0:
+	- It's not a problem.
+		[signal arg="orange"]
+		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		You receive $.
+	- I'll make due...
+		[signal arg="yellow"]
+		"EK Test Character 01": I'll make due...somehow.
+		You receive $.
+	- ...
+		[signal arg="green"]
+		"EK Test Character 01": ...Enjoy your pizza.
+		You receive $.
+elif {dial} == 4.0:
+	- I'll make due...
+		[signal arg="yellow"]
+		"EK Test Character 01": I'll make due...somehow.
+		Clementine: You receive $.
+	- ...
+		[signal arg="green"]
+		"EK Test Character 01": ...Enjoy your pizza.
+		Clementine: You receive $.
+	- I'm ruined!
+		[signal arg="blue"]
+		"EK Test Character 01": What am I gonna do now? I'm ruined!
+		Clementine: You receive $.
+elif {dial} == 5.0:
+	- No, that's alright.
+		[signal arg="yellow"]
+		"EK Test Character 01": I'll make due...somehow.
+		Clementine: You receive $.
+	- Enjoy your pizza.
+		[signal arg="green"]
+		"EK Test Character 01": Enjoy your pizza, Ma'am.
+		Clementine: You receive $$.
+	- Just one?
+		[signal arg="blue"]
+		"EK Test Character 01": One dollar's not going to help...
+		Clementine: You receive $$.
 [signal arg="nextInteraction"]
