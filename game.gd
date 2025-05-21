@@ -17,7 +17,7 @@ func _process(delta):
 # Signals a function call or set of operations based on a given string.
 # This is connected to the "Signal" timeline entry within the Dialogic plug-in.
 func _signal(argument: String):
-	var colorVal = 3
+	var colorVal = 3 # Default color value
 	match argument:
 		"saveGame":
 			Dialogic.Save.save()
@@ -65,6 +65,8 @@ func _nextInteraction():
 	if (numInteract >= 8):
 		print("endGame")
 		Dialogic.start_timeline("end_screen")
+		
+	# Randomized next scene logic.
 	var random = randi_range(1,8)
 	while (interactions[random - 1] != 0 && numInteract < 8):
 		random = randi_range(1,8)
