@@ -1,5 +1,4 @@
-TestNPC: This is act 7.
-TestNPC: Where's my pizza? You were supposed to be here at 6\:00 !!!
+TestNPC: This is scene 4.
 if {dial} < 3.0:
 	- red
 		[signal arg="red"]

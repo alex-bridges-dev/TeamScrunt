@@ -40,9 +40,6 @@ func _signal(argument: String):
 		"blue":
 			colorVal = 5
 			_updateDial(colorVal)
-		"purple":
-			colorVal = 6
-			_updateDial(colorVal)
 		"nextInteraction":
 			_nextInteraction()
 		"graph":
@@ -67,7 +64,7 @@ func _nextInteraction():
 	interactions[0] = 1
 	if (numInteract >= 8):
 		print("endGame")
-		get_tree().quit()
+		Dialogic.start_timeline("end_screen")
 	var random = randi_range(1,8)
 	while (interactions[random - 1] != 0 && numInteract < 8):
 		random = randi_range(1,8)
@@ -78,35 +75,35 @@ func _nextInteraction():
 		print(random)
 		match random:
 			1:
-				Dialogic.start_timeline("act1")
+				Dialogic.start_timeline("Scene_1")
 				interactions[0] = 1
 				numInteract += 1
 			2:
-				Dialogic.start_timeline("act2")
+				Dialogic.start_timeline("Scene_2")
 				interactions[1] = 1
 				numInteract += 1
 			3:
-				Dialogic.start_timeline("act3")
+				Dialogic.start_timeline("Scene_3")
 				interactions[2] = 1
 				numInteract += 1
 			4:
-				Dialogic.start_timeline("act4")
+				Dialogic.start_timeline("Scene_4")
 				interactions[3] = 1
 				numInteract += 1
 			5:
-				Dialogic.start_timeline("act5")
+				Dialogic.start_timeline("Scene_5")
 				interactions[4] = 1
 				numInteract += 1
 			6:
-				Dialogic.start_timeline("act6")
+				Dialogic.start_timeline("Scene_6")
 				interactions[5] = 1
 				numInteract += 1
 			7:
-				Dialogic.start_timeline("act7")
+				Dialogic.start_timeline("Scene_7")
 				interactions[6] = 1
 				numInteract += 1
 			8:
-				Dialogic.start_timeline("act8")
+				Dialogic.start_timeline("Scene_8")
 				interactions[7] = 1
 				numInteract += 1
 	print("Interactions: ")
