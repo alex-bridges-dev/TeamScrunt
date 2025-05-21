@@ -46,7 +46,9 @@ glossary/default_case_sensitive=true
 variables={
 "dial": 3,
 "nextInteraction": 0,
-"playerName": "default"
+"playerName": "default",
+"randomVariable": "\"randomVariable\"",
+"tipTotal": 0.0
 }
 extensions_folder="res://addons/dialogic_additions"
 text/letter_speed=0.01

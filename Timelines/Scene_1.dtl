@@ -60,7 +60,7 @@ if {dial} == 1.0:
 	- On second thought...
 		[signal arg="yellow"]
 		"EK Test Character 01": On second thought, I really need the money.
-		Clementine: You receive $.
+		Clementine: You receive $
 elif {dial} == 2.0:
 	- Actually, you keep it.
 		[signal arg="red"]
