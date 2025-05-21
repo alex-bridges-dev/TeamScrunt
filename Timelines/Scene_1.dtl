@@ -1,5 +1,6 @@
 "Sweet Old Customer": Hello there, dear!
 "Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
+set {dial} = 2.0
 if {dial} < 3.0:
 	- You keep it.
 		[signal arg="red"]
@@ -60,7 +61,8 @@ if {dial} == 1.0:
 	- On second thought...
 		[signal arg="yellow"]
 		"EK Test Character 01": On second thought, I really need the money.
-		Clementine: You receive $
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 elif {dial} == 2.0:
 	- Actually, you keep it.
 		[signal arg="red"]
@@ -69,48 +71,59 @@ elif {dial} == 2.0:
 	- Thanks again.
 		[signal arg="orange"]
 		"EK Test Character 01": Thanks again, Ma'am. Enjoy your pizza.
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 	- I'll make due...
 		[signal arg="yellow"]
 		"EK Test Character 01": I'll make due...somehow.
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 elif {dial} == 3.0:
 	- It's not a problem.
 		[signal arg="orange"]
 		"EK Test Character 01": Don't worry about it, I appreciate the tip.
-		You receive $.
+		You receive $1.37.
+		set {tipTotal} += 1.37
 	- I'll make due...
 		[signal arg="yellow"]
 		"EK Test Character 01": I'll make due...somehow.
-		You receive $.
+		You receive $1.37.
+		set {tipTotal} += 1.37
 	- ...
 		[signal arg="green"]
 		"EK Test Character 01": ...Enjoy your pizza.
-		You receive $.
+		You receive $1.37.
+		set {tipTotal} += 1.37
 elif {dial} == 4.0:
 	- I'll make due...
 		[signal arg="yellow"]
 		"EK Test Character 01": I'll make due...somehow.
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 	- ...
 		[signal arg="green"]
 		"EK Test Character 01": ...Enjoy your pizza.
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 	- I'm ruined!
 		[signal arg="blue"]
 		"EK Test Character 01": What am I gonna do now? I'm ruined!
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 elif {dial} == 5.0:
 	- No, that's alright.
 		[signal arg="yellow"]
 		"EK Test Character 01": I'll make due...somehow.
-		Clementine: You receive $.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
 	- Enjoy your pizza.
 		[signal arg="green"]
 		"EK Test Character 01": Enjoy your pizza, Ma'am.
-		Clementine: You receive $$.
+		Clementine: You receive $2.37.
+		set {tipTotal} += 2.37
 	- Just one?
 		[signal arg="blue"]
 		"EK Test Character 01": One dollar's not going to help...
-		Clementine: You receive $$.
+		Clementine: You receive $2.37.
+		set {tipTotal} += 2.37
 [signal arg="nextInteraction"]
