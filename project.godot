@@ -30,13 +30,13 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "Scene_1": "res://Timelines/Scene_1.dtl",
-"Scene_2": "res://Scene_2.dtl",
-"Scene_3": "res://Scene_3.dtl",
-"Scene_4": "res://Scene_4.dtl",
-"Scene_5": "res://Scene_5.dtl",
-"Scene_6": "res://Scene_6.dtl",
-"Scene_7": "res://Scene_7.dtl",
-"Scene_8": "res://Scene_8.dtl",
+"Scene_2": "res://Timelines/Scene_2.dtl",
+"Scene_3": "res://Timelines/Scene_3.dtl",
+"Scene_4": "res://Timelines/Scene_4.dtl",
+"Scene_5": "res://Timelines/Scene_5.dtl",
+"Scene_6": "res://Timelines/Scene_6.dtl",
+"Scene_7": "res://Timelines/Scene_7.dtl",
+"Scene_8": "res://Timelines/Scene_8.dtl",
 "end_screen": "res://end_screen.dtl",
 "mainMenu": "res://Timelines/mainMenu.dtl"
 }
