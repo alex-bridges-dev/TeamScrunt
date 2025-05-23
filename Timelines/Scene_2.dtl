@@ -1,23 +1,129 @@
-TestNPC: This is scene 2.
+TestNPC: Did you bring my extra sauce??
 if {dial} < 3.0:
-	- red
+	- Dude, it's right here.
 		[signal arg="red"]
-	- orange
+		"EK Test Character 01": Yeah, it's right here in this container...
+		"EK Test Character 01": Right on top of the box.
+		Clementine: The customer doesn't like your tone.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: I know it was you who took it! Bet you didn't think I'd catch on, did you?
+	- Sure did!
 		[signal arg="orange"]
-	- yellow
+		"EK Test Character 01": I've got your sauce right here for you.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
+	- Yep, here it is.
 		[signal arg="yellow"]
+		"EK Test Character 01": Your sauce is right here on top.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
 elif {dial} == 3.0:
-	- orange
+	- Sure did!
 		[signal arg="orange"]
-	- yellow
+		"EK Test Character 01": I've got your sauce right here for you.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
+	- Yep, here it is.
 		[signal arg="yellow"]
-	- green
+		"EK Test Character 01": Your sauce is right here on top.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
+	- I brought it.
 		[signal arg="green"]
+		"EK Test Character 01": One extra side of sauce, as requested.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
 elif {dial} > 3.0:
-	- yellow
+	- Yep, here it is.
 		[signal arg="yellow"]
-	- green
+		"EK Test Character 01": Your sauce is right here on top.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
+	- I brought it.
 		[signal arg="green"]
-	- blue
-		[signal arg = "blue"]
+		"EK Test Character 01": One extra side of sauce, as requested.
+		Clementine: The customer is suspicious.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+		TestNPC: Someone took it! Was it you?
+	- Of course, sir!
+		[signal arg="blue"]
+		"EK Test Character 01": Don't worry, sir, I brought it!
+		"EK Test Character 01": One side of extra sauce, just like it says on the receipt.
+		Clementine: The customer is unmoved.
+		TestNPC: Last time, I paid for extra sauce but I never got any.
+if {dial} == 1.0:
+	- You caught me!
+		[signal arg="red"]
+		"EK Test Character 01": You got me! I'm the infamous sauce thief, here to steal your 99¢ side sauce!
+		Clementine: You receive $0.
+	- Why would someone steal your sauce?
+		[signal arg="orange"]
+		"EK Test Character 01": Why would anyone want to steal your sauce? That's ridiculous!
+		Clementine: You receive $0.
+	- Um...
+		[signal arg="yellow"]
+		"EK Test Character 01": I...um...enjoy your pizza.
+		Clementine: You receive $0.
+elif {dial} == 2.0:
+	- Sounds fake.
+		[signal arg="red"]
+		"EK Test Character 01": Someone stole your 99¢ side sauce? Yeah, right.
+		Clementine: You receive $0.
+	- Of course not!
+		[signal arg="orange"]
+		"EK Test Character 01": Why would I steal your sauce?
+		Clementine: You receive $0.
+	- It was probably a mistake.
+		[signal arg="yellow"]
+		"EK Test Character 01": Sir, it was probably just an innocent mistake.
+		Clementine: You receive $0.
+elif {dial} == 3.0:
+	- Of course not!
+		[signal arg="orange"]
+		"EK Test Character 01": Why would I steal your sauce?
+		Clementine: You receive $0.
+	- It was probably a mistake.
+		[signal arg="yellow"]
+		"EK Test Character 01": Sir, it was probably just an innocent mistake.
+		Clementine: You receive $0.
+	- It wasn't me.
+		[signal arg="green"]
+		"EK Test Character 01": No, sir, it wasn't me.
+		Clementine: You receive $0.
+elif {dial} == 4.0:
+	- It was probably a mistake.
+		[signal arg="yellow"]
+		"EK Test Character 01": Sir, it was probably just an innocent mistake.
+		Clementine: You receive $0.
+	- It wasn't me.
+		[signal arg="green"]
+		"EK Test Character 01": No, sir. Sorry to hear that.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
+	- N-no, I would never!
+		[signal arg="blue"]
+		"EK Test Character 01": No sir, I would never! Please don't tell my boss!
+		Clementine: You receive $0.
+elif {dial} == 5.0:
+	- It was probably a mistake.
+		[signal arg="yellow"]
+		"EK Test Character 01": There must have been some kind of mistake. Sorry about that.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
+	- That's unfortunate.
+		[signal arg="green"]
+		"EK Test Character 01": Sorry to hear that, sir.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
+	- I'm so sorry!
+		[signal arg="blue"]
+		"EK Test Character 01": Sir, I'm so sorry! Here, please accept this.
+		Clementine: You lose $1.
+		set {tipTotal} -= 1.0
 [signal arg="nextInteraction"]
