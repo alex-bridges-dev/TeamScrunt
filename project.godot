@@ -26,7 +26,6 @@ directories/dch_directory={
 "EK Test Character 01": "res://Characters/EK Test Character 01.dch",
 "Sweet Old Customer": "res://Characters/Sweet Old Customer.dch",
 "TestNPC": "res://Characters/TestNPC.dch",
-"Tip-entine": "res://Characters/Tip-entine.dch",
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
