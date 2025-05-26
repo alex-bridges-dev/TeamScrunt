@@ -1,0 +1,57 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(1, 1, 1, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "Character_Style"
+},
+&"default_portrait": "Good Dog",
+&"description": "",
+&"display_name": "Good Dog",
+&"mirror": false,
+&"nicknames": ["Dog"],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"Aunt_May(002F)": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Aunt_May(002F).PNG\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Good Dog": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Good Dog.jpg\""
+},
+"ignore_char_scale": false,
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Pizza Courier 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Pizza Courier 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"number one customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/number one customer.PNG\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

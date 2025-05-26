@@ -7,126 +7,126 @@
 if {dial} < 3.0:
 	- You keep it.
 		[signal arg="red"]
-		"EK Test Character 01": You hold onto that, Ma'am.
+		"Pizza Courier": You hold onto that, Ma'am.
 		Clementine: The customer loved that.
 		"Sweet Old Customer": That's so sweet of you! Are you sure?
 	- Don't worry about it.
 		[signal arg="orange"]
-		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		"Pizza Courier": Don't worry about it, I appreciate the tip.
 		Clementine: The customer is relieved.
 		"Sweet Old Customer": Of course, dear.
 	- That's okay...
 		[signal arg="yellow"]
-		"EK Test Character 01": Oh, that's alright...
+		"Pizza Courier": Oh, that's alright...
 		Clementine: The customer is embarrassed.
 		"Sweet Old Customer": I am very, very sorry.
 elif {dial} == 3.0:
 	- Don't worry about it.
 		[signal arg="orange"]
-		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		"Pizza Courier": Don't worry about it, I appreciate the tip.
 		Clementine: The customer is relieved.
 		"Sweet Old Customer": Of course, dear.
 	- That's okay...
 		[signal arg="yellow"]
-		"EK Test Character 01": Oh, that's alright...
+		"Pizza Courier": Oh, that's alright...
 		Clementine: The customer is embarrassed.
 		"Sweet Old Customer": I am very, very sorry.
 	- ...Thanks.
 		[signal arg="green"]
-		"EK Test Character 01": Gee, thanks.
+		"Pizza Courier": Gee, thanks.
 		Clementine: The customer is embarrassed.
 		"Sweet Old Customer": I am very, very sorry.
 elif {dial} > 3.0:
 	- That's okay...
 		[signal arg="yellow"]
-		"EK Test Character 01": Oh, that's alright...
+		"Pizza Courier": Oh, that's alright...
 		Clementine: The customer is embarrassed.
 		"Sweet Old Customer": I am very, very sorry.
 	- ...Thanks.
 		[signal arg="green"]
-		"EK Test Character 01": Gee, thanks.
+		"Pizza Courier": Gee, thanks.
 		Clementine: The customer is embarrassed.
 		"Sweet Old Customer": I am very, very sorry.
 	- I'm ruined!
 		[signal arg="blue"]
-		"EK Test Character 01": This is a disaster! I'M RUINED!!
+		"Pizza Courier": This is a disaster! I'M RUINED!!
 		Clementine: The customer is distraught.
 		"Sweet Old Customer": Oh, dear! Here, I think I have another dollar I can give you...
 if {dial} == 1.0:
 	- I insist.
 		[signal arg="red"]
-		"EK Test Character 01": I insist. Enjoy your pizza.
+		"Pizza Courier": I insist. Enjoy your pizza.
 		Clementine: You receive $0.
 	- Of course.
 		[signal arg="orange"]
-		"EK Test Character 01": Of course. Enjoy your pizza.
+		"Pizza Courier": Of course. Enjoy your pizza.
 		Clementine: You receive $0.
 	- On second thought...
 		[signal arg="yellow"]
-		"EK Test Character 01": On second thought, I really need the money.
+		"Pizza Courier": On second thought, I really need the money.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 2.0:
 	- Actually, you keep it.
 		[signal arg="red"]
-		"EK Test Character 01": On second thought, you keep it.
+		"Pizza Courier": On second thought, you keep it.
 		Clementine: You receive $0.
 	- Thanks again.
 		[signal arg="orange"]
-		"EK Test Character 01": Thanks again, Ma'am. Enjoy your pizza.
+		"Pizza Courier": Thanks again, Ma'am. Enjoy your pizza.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- I'll make due...
 		[signal arg="yellow"]
-		"EK Test Character 01": I'll make due...somehow.
+		"Pizza Courier": I'll make due...somehow.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 3.0:
 	- It's not a problem.
 		[signal arg="orange"]
-		"EK Test Character 01": Don't worry about it, I appreciate the tip.
+		"Pizza Courier": Don't worry about it, I appreciate the tip.
 		You receive $1.37.
 		set {tipTotal} += 1.37
 	- I'll make due...
 		[signal arg="yellow"]
-		"EK Test Character 01": I'll make due...somehow.
+		"Pizza Courier": I'll make due...somehow.
 		You receive $1.37.
 		set {tipTotal} += 1.37
 	- ...
 		[signal arg="green"]
-		"EK Test Character 01": ...Enjoy your pizza.
+		"Pizza Courier": ...Enjoy your pizza.
 		You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 4.0:
 	- I'll make due...
 		[signal arg="yellow"]
-		"EK Test Character 01": I'll make due...somehow.
+		"Pizza Courier": I'll make due...somehow.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- ...
 		[signal arg="green"]
-		"EK Test Character 01": ...Enjoy your pizza.
+		"Pizza Courier": ...Enjoy your pizza.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- I'm ruined!
 		[signal arg="blue"]
-		"EK Test Character 01": What am I gonna do now? I'm ruined!
+		"Pizza Courier": What am I gonna do now? I'm ruined!
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 5.0:
 	- No, that's alright.
 		[signal arg="yellow"]
-		"EK Test Character 01": I'll make due...somehow.
+		"Pizza Courier": I'll make due...somehow.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- Enjoy your pizza.
 		[signal arg="green"]
-		"EK Test Character 01": Enjoy your pizza, Ma'am.
+		"Pizza Courier": Enjoy your pizza, Ma'am.
 		Clementine: You receive $2.37.
 		set {tipTotal} += 2.37
 	- Just one?
 		[signal arg="blue"]
-		"EK Test Character 01": One dollar's not going to help...
+		"Pizza Courier": One dollar's not going to help...
 		Clementine: You receive $2.37.
 		set {tipTotal} += 2.37
 [sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]

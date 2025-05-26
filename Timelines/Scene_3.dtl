@@ -1,23 +1,134 @@
-TestNPC: This is scene 3.
+[sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
+[wait time="0.5"]
+"Good Dog": Woof!
 if {dial} < 3.0:
-	- red
+	- Who's a good dog?
 		[signal arg="red"]
-	- orange
+		"Pizza Courier": Who's a good dog? Are YOU a good dog?
+		Clementine: The customer is excited.
+		"Good Dog": Woof, woof!
+	- Hey, girl!
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Hey there, girl! Hungry for some pizza?
+		Clementine: The customer is excited.
+		"Good Dog": Woof, woof!
+	- Where's your human?
 		[signal arg="yellow"]
+		"Pizza Courier": Where's your human?
+		Clementine: The customer is annoyed.
+		"Good Dog": Woof, woof!
 elif {dial} == 3.0:
-	- orange
+	- Hey, girl!
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Hey there, girl! Hungry for some pizza?
+		Clementine: The customer is excited.
+		"Good Dog": Woof, woof!
+	- Where's your human?
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Where's your human?
+		Clementine: The customer is annoyed.
+		"Good Dog": Woof, woof!
+	- This isn't for you!
 		[signal arg="green"]
+		"Pizza Courier": Dogs can't order pizza!
+		Clementine: The customer didn't like that.
+		"Good Dog": Grrr...
 elif {dial} > 3.0:
-	- yellow
+	- Where's your human?
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Where's your human?
+		Clementine: The customer is annoyed.
+		"Good Dog": Woof, woof!
+	- This isn't for you!
 		[signal arg="green"]
-	- blue
-		[signal arg = "blue"]
+		"Pizza Courier": Dogs can't order pizza!
+		Clementine: The customer didn't like that.
+		"Good Dog": Grrr...
+	- *scream*
+		[signal arg="blue"]
+		"Pizza Courier": Ahhhhhh!
+		Clementine: The customer is confused.
+		"Good Dog": Woof, woof!
+if {dial} == 1.0:
+	- Good dogs get pizza!
+		[signal arg="red"]
+		"Pizza Courier": You ARE a good dog! And good dogs get pizza!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Enjoy your pizza!
+		[signal arg="orange"]
+		"Pizza Courier": This pizza's just for you! Enjoy.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Here you go.
+		[signal arg="yellow"]
+		"Pizza Courier": Here you go, girl.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+elif {dial} == 2.0:
+	- Good dog!
+		[signal arg="red"]
+		"Pizza Courier": You're such a good dog! Enjoy your pizza!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- It's all yours.
+		[signal arg="orange"]
+		"Pizza Courier": The pizza is all yours, girl. Enjoy!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Here you go.
+		[signal arg="yellow"]
+		"Pizza Courier": Here you go, girl.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+elif {dial} == 3.0:
+	- It's all yours.
+		[signal arg="orange"]
+		"Pizza Courier": This pizza is all yours, girl. Enjoy!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Here you go.
+		[signal arg="yellow"]
+		"Pizza Courier": Alright, alright, here you go.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Just take it.
+		[signal arg="green"]
+		"Pizza Courier": Fine, just take it.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+elif {dial} == 4.0:
+	- Fine.
+		[signal arg="yellow"]
+		"Pizza Courier": Fine, here you go.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- No pizza!
+		[signal arg="green"]
+		"Pizza Courier": I said it's not for you!
+		Clementine: You receive $0.
+	- I'm out of here!
+		[signal arg="blue"]
+		"Pizza Courier": This is too much, I'm out of here!
+		Clementine: You receive $0.
+elif {dial} == 5.0:
+	- Here you go...
+		[signal arg="yellow"]
+		"Pizza Courier": Uh...here you go.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Just take it!
+		[signal arg="green"]
+		"Pizza Courier": Just take it, already!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Please don't hurt me!
+		[signal arg="blue"]
+		"Pizza Courier": Take the pizza, just please don't hurt me!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+[sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]
+[wait time="2.0"]
 [signal arg="nextInteraction"]
