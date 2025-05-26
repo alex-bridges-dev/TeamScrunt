@@ -1,3 +1,7 @@
+[sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
+[wait time="0.5"]
 "Sweet Old Customer": Hello there, dear!
 "Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
 if {dial} < 3.0:
@@ -125,4 +129,6 @@ elif {dial} == 5.0:
 		"EK Test Character 01": One dollar's not going to help...
 		Clementine: You receive $2.37.
 		set {tipTotal} += 2.37
+[sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]
+[wait time="2.0"]
 [signal arg="nextInteraction"]
