@@ -23,6 +23,7 @@ Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
 
 directories/dch_directory={
 "Clementine": "res://Characters/Clementine.dch",
+"Disheveled Customer": "res://Characters/Disheveled Customer.dch",
 "Good Dog": "res://Characters/Good Dog.dch",
 "Pizza Courier": "res://Characters/Pizza Courier.dch",
 "Sweet Old Customer": "res://Characters/Sweet Old Customer.dch",

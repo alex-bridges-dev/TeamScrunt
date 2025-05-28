@@ -1,23 +1,145 @@
-TestNPC: This is scene 4.
+[sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
+[wait time="0.5"]
+"Disheveled Customer": Yoooooooo, there you are!
 if {dial} < 3.0:
-	- red
+	- Where are your pants?
 		[signal arg="red"]
-	- orange
+		"Pizza Courier": Bro, where are your pants?
+		Clementine: The customer is confused.
+		"Disheveled Customer": Huh?
+		"Disheveled Customer": Oh, yeah, haha.
+		"Disheveled Customer": I'm not wearing them for, like, efficiency reasons.
+	- Here I am!
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Yep, here I am!
+		Clementine: The customer loved that.
+		"Disheveled Customer": Haha, you're so RIGHT, dude!
+		"Disheveled Customer": There you are!
+	- Here's your pizza.
 		[signal arg="yellow"]
+		"Pizza Courier": I've got your pizza.
+		Clementine: The customer liked that.
+		"Disheveled Customer": Sweet! You can keep the change.
 elif {dial} == 3.0:
-	- orange
+	- Here I am!
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Yep, here I am!
+		Clementine: The customer loved that.
+		"Disheveled Customer": Haha, you're so RIGHT, dude!
+		"Disheveled Customer": There you are!
+	- Here's your pizza.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": I've got your pizza.
+		Clementine: The customer liked that.
+		"Disheveled Customer": Sweet! You can keep the change.
+	- You're not wearing pants.
 		[signal arg="green"]
+		"Pizza Courier": Um, you're not any wearing pants.
+		Clementine: The customer is confused.
+		"Disheveled Customer": Huh?
+		"Disheveled Customer": Oh, yeah, haha.
+		"Disheveled Customer": I'm not wearing them for, like, efficiency reasons.
 elif {dial} > 3.0:
-	- yellow
+	- Here's your pizza.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": I've got your pizza.
+		Clementine: The customer liked that.
+		"Disheveled Customer": Sweet! You can keep the change.
+	- You're not wearing pants.
 		[signal arg="green"]
-	- blue
-		[signal arg = "blue"]
+		"Pizza Courier": Um, you're not any wearing pants.
+		Clementine: The customer is confused.
+		"Disheveled Customer": Huh?
+		"Disheveled Customer": Oh, yeah, haha.
+		"Disheveled Customer": I'm not wearing them for, like, efficiency reasons.
+	- Uh, hi...
+		[signal arg="blue"]
+		"Pizza Courier": Oh...umm, hi...
+		Clementine: The customer is out of it.
+		"Disheveled Customer": So, whaddaya got for me??
+if {dial} == 1.0:
+	- Time to pay up.
+		[signal arg="red"]
+		"Pizza Courier": Well, now it's time to efficiently pay up.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- I know what you mean.
+		[signal arg="orange"]
+		"Pizza Courier": Yeah, totally. I know what you mean.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Enjoy your pizza.
+		[signal arg="yellow"]
+		"Pizza Courier": Here's your pizza. Enjoy.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+elif {dial} == 2.0:
+	- Put on some pants.
+		[signal arg="red"]
+		"Pizza Courier": Haha, okay, now go put on some pants.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Okay, bye!
+		[signal arg="orange"]
+		"Pizza Courier": Have a good night!
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Haha...
+		[signal arg="yellow"]
+		"Pizza Courier": Haha...okay...
+		"Pizza Courier": Bye.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+elif {dial} == 3.0:
+	- Thanks!
+		[signal arg="orange"]
+		"Pizza Courier": Thanks a lot!
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Enjoy.
+		[signal arg="yellow"]
+		"Pizza Courier": Have a good one. Enjoy.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Bye.
+		[signal arg="green"]
+		"Pizza Courier": Okay, bye.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+elif {dial} == 4.0:
+	- Enjoy your pizza.
+		[signal arg="yellow"]
+		"Pizza Courier": Haha, okay. Enjoy your pizza, I guess.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Sure...
+		[signal arg="green"]
+		"Pizza Courier": Yeah, sure, dude...
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- Please take your pizza.
+		[signal arg="blue"]
+		"Pizza Courier": I...um...please just take your pizza.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+elif {dial} == 5.0:
+	- Here's your pizza.
+		[signal arg="yellow"]
+		"Pizza Courier": Here's your pizza. Enjoy.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- For real?
+		[signal arg="green"]
+		"Pizza Courier": It's your pizza...the one that you ordered?
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+	- I can't look at you.
+		[signal arg="blue"]
+		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
+		Clementine: You receive $28.53.
+		set {tipTotal} += 28.5
+[sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]
+[wait time="2.0"]
 [signal arg="nextInteraction"]
