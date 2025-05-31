@@ -47,7 +47,9 @@ overrides = {}
 [sub_resource type="Resource" id="Resource_gs4ip"]
 script = ExtResource("1_ygshl")
 scene = ExtResource("8_7hxo7")
-overrides = {}
+overrides = {
+"show_all_choices": "false"
+}
 
 [resource]
 script = ExtResource("9_nx8ac")
@@ -65,4 +67,4 @@ layer_info = {
 }
 base_overrides = {}
 layers = Array[ExtResource("1_ygshl")]([])
-metadata/_latest_layer = "12"
+metadata/_latest_layer = "16"

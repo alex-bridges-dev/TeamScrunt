@@ -1,3 +1,4 @@
+[history action="resume"]
 [sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
 [wait time="1.0"]
 [sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
