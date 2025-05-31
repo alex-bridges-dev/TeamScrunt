@@ -17,7 +17,7 @@
 &"portraits": {
 "Aunt_May(002F)": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/Aunt_May(002F).PNG\""
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -26,10 +26,10 @@
 },
 "Good Dog": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/Good Dog.jpg\""
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
 },
 "ignore_char_scale": false,
-"mirror": true,
+"mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
