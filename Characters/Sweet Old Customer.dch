@@ -8,25 +8,43 @@
 "sound_moods": {},
 "style": "Character_Style"
 },
-&"default_portrait": "Aunt_May(002F)",
+&"default_portrait": "Sweet Old Lady 01",
 &"description": "",
 &"display_name": "Sweet, Old Customer",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
-"Aunt_May(002F)": {
+"Dog Customer": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/Sweet Old Lady 01.png\""
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
 },
-"number one customer": {
+"Drunk Guy": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/number one customer.PNG\""
+"image": "\"res://Characters/Character Portraits/Drunk Guy.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Pizza Courier 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Pizza Courier 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Sweet Old Lady 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Sweet Old Lady 01.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

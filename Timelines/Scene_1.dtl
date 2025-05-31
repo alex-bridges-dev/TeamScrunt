@@ -3,19 +3,19 @@
 [wait time="1.0"]
 [sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
 [wait time="0.5"]
-"Sweet Old Customer": Hello there, dearie!
-"Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
+"Sweet Old Customer" (Sweet Old Lady 01): Hello there, dearie!
+"Sweet Old Customer" (Sweet Old Lady 01): I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
 if {dial} < 3.0:
 	- You keep it.
 		[signal arg="red"]
 		"Pizza Courier": You hold onto that, Ma'am.
 		Clementine: The customer loved that.
-		"Sweet Old Customer": That's so sweet of you! Are you sure?
+		"Sweet Old Customer" (Sweet Old Lady 01): That's so sweet of you! Are you sure?
 	- Don't worry about it.
 		[signal arg="orange"]
 		"Pizza Courier": Don't worry about it, I appreciate the tip.
 		Clementine: The customer is relieved.
-		"Sweet Old Customer": Of course, dear.
+		"Sweet Old Customer" (Sweet Old Lady 01): Of course, dear.
 	- That's okay...
 		[signal arg="yellow"]
 		"Pizza Courier": Oh, that's alright...
