@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dfc8ot7piqw7e"]
+[gd_scene load_steps=7 format=3 uid="uid://70gik4iaymj8"]
 
 [ext_resource type="Script" uid="uid://d4npvgp6pye2i" path="res://addons/dialogic/Modules/Character/node_portrait_container.gd" id="1_4jxq7"]
 [ext_resource type="Script" uid="uid://vls40mu4kjbp" path="res://TextboxWithPortrait/speaker_portrait_textbox_layer.gd" id="1_7jt4d"]
