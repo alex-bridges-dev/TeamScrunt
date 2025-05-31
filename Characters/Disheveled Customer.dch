@@ -8,7 +8,7 @@
 "sound_moods": {},
 "style": "Character_Style"
 },
-&"default_portrait": "Aunt_May(002F)",
+&"default_portrait": "DrunkGuy(09F8)",
 &"description": "",
 &"display_name": "Disheveled Customer",
 &"mirror": false,
@@ -26,7 +26,7 @@
 },
 "DrunkGuy(09F8)": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/DrunkGuy(09F8).PNG\""
+"image": "\"res://Characters/Character Portraits/Drunk Guy.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

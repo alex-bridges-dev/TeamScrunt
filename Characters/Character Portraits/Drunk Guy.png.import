@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3ile2oe61nsp"
-path="res://.godot/imported/Good Dog.jpg-812836daf4f625431418d8bba164e7a1.ctex"
+uid="uid://bc1hpq2ajmtaw"
+path="res://.godot/imported/Drunk Guy.png-cccd224d953573e48be802f682988116.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Characters/Character Portraits/Good Dog.jpg"
-dest_files=["res://.godot/imported/Good Dog.jpg-812836daf4f625431418d8bba164e7a1.ctex"]
+source_file="res://Characters/Character Portraits/Drunk Guy.png"
+dest_files=["res://.godot/imported/Drunk Guy.png-cccd224d953573e48be802f682988116.ctex"]
 
 [params]
 
