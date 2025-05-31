@@ -2,7 +2,7 @@
 [wait time="1.0"]
 [sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
 [wait time="0.5"]
-"Sweet Old Customer": Hello there, dear!
+"Sweet Old Customer": Hello there, dearie!
 "Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
 if {dial} < 3.0:
 	- You keep it.
