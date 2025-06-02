@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3ile2oe61nsp"
-path="res://.godot/imported/Good Dog.jpg-812836daf4f625431418d8bba164e7a1.ctex"
+uid="uid://davhf0ya1t313"
+path="res://.godot/imported/Dog Customer.png-c2d7d11c37d5393b23c9e6f3823a9525.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Characters/Character Portraits/Good Dog.jpg"
-dest_files=["res://.godot/imported/Good Dog.jpg-812836daf4f625431418d8bba164e7a1.ctex"]
+source_file="res://Characters/Character Portraits/Dog Customer.png"
+dest_files=["res://.godot/imported/Dog Customer.png-c2d7d11c37d5393b23c9e6f3823a9525.ctex"]
 
 [params]
 

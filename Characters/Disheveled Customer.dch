@@ -8,38 +8,31 @@
 "sound_moods": {},
 "style": "NPC_Style"
 },
-<<<<<<< HEAD
-&"default_portrait": "Sweet Old Lady 01",
-=======
-&"default_portrait": "Aunt_May(002F)",
->>>>>>> parent of d5d65fb (Merge branch 'test' of https://github.com/alexbridges97/TeamScrunt into test)
+&"default_portrait": "Drunk Guy",
 &"description": "",
-&"display_name": "DISCHEVELED CUSTOMER",
+&"display_name": "Disheveled Customer",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
-<<<<<<< HEAD
-=======
-"Aunt_May(002F)": {
+"Dog Customer": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/Aunt_May(002F).PNG\""
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
 },
-"DrunkGuy(09F8)": {
+"Drunk Guy": {
 "export_overrides": {
-"image": "\"res://Characters/Character Portraits/DrunkGuy(09F8).PNG\""
+"image": "\"res://Characters/Character Portraits/Drunk Guy.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
 },
->>>>>>> parent of d5d65fb (Merge branch 'test' of https://github.com/alexbridges97/TeamScrunt into test)
 "Pizza Courier 01": {
 "export_overrides": {
 "image": "\"res://Characters/Character Portraits/Pizza Courier 01.png\""
