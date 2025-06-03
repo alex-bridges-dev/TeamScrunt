@@ -19,15 +19,16 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -250.0
-offset_top = -400.0
-offset_right = -250.0
-offset_bottom = -400.0
+offset_left = 3.0
+offset_top = -31.0
+offset_right = -631.0
+offset_bottom = -444.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_7jt4d")
 box_panel = "res://addons/dialogic/Modules/DefaultLayoutParts/Layer_SpeakerPortraitTextbox/default_stylebox.tres"
+box_size = Vector2(325, 100)
 
 [node name="Anchor" type="Control" parent="."]
 layout_mode = 1
@@ -64,6 +65,7 @@ theme_override_constants/separation = 15
 
 [node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox"]
 unique_name_in_owner = true
+visible = false
 clip_children = 1
 layout_mode = 2
 size_flags_horizontal = 3
@@ -123,7 +125,7 @@ size_flags_vertical = 3
 theme_override_font_sizes/normal_font_size = 6
 bbcode_enabled = true
 text = "Some text"
-scroll_following = true
+scroll_active = false
 visible_characters_behavior = 1
 script = ExtResource("3_11puy")
 alignment = 1

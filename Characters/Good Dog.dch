@@ -6,11 +6,11 @@
 &"custom_info": {
 "sound_mood_default": "",
 "sound_moods": {},
-"style": "Character_Style"
+"style": "NPC_Style"
 },
 &"default_portrait": "Dog Customer",
 &"description": "",
-&"display_name": "DOG",
+&"display_name": "Dog",
 &"mirror": false,
 &"nicknames": ["Dog"],
 &"offset": Vector2(0, 0),

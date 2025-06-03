@@ -27,7 +27,15 @@ overrides = {}
 [sub_resource type="Resource" id="Resource_roxey"]
 script = ExtResource("1_h7kwj")
 scene = ExtResource("4_h7kwj")
-overrides = {}
+overrides = {
+"box_distance": "100.0",
+"box_modulate_custom_color": "Color(0.921875, 0.921875, 0.921875, 1)",
+"box_modulate_global_color": "false",
+"box_size": "Vector2(400, 100)",
+"text_alignment": "1",
+"text_custom_color": "Color(0, 0, 0, 1)",
+"text_use_global_color": "false"
+}
 
 [sub_resource type="Resource" id="Resource_y75qj"]
 script = ExtResource("1_h7kwj")
