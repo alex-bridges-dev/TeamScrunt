@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://20dxtlarsmmp"
+path="res://.godot/imported/Title Screen Music.ogg-825b375867d4761907ebd84ae5762eb2.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sounds/Music/Title Screen Music.ogg"
+dest_files=["res://.godot/imported/Title Screen Music.ogg-825b375867d4761907ebd84ae5762eb2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

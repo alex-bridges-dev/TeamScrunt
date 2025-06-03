@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0fvypdfs030p"
+path="res://.godot/imported/Rich Customer Music.ogg-63d610b592255930ee88032bacac158b.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sounds/Music/Rich Customer Music.ogg"
+dest_files=["res://.godot/imported/Rich Customer Music.ogg-63d610b592255930ee88032bacac158b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,14 +1,15 @@
 [history action="resume"]
-[sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
 [wait time="1.0"]
-[sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
 [wait time="0.5"]
+[music path="res://Sounds/Music/SweetOldLady Music.ogg" fade="0.0" volume="0.0"]
 "Sweet Old Customer": Hello there, dearie!
 "Sweet Old Customer": I'm so sorry that there's not more for the tip. There was a problem with my benefits payment this month.
 if {dial} < 3.0:
 	- You keep it.
 		[signal arg="red"]
-		"Pizza Courier": You hold onto that, Ma'am.
+		"Pizza Courier": You hold onto that, ma'am.
 		Clementine: The customer loved that.
 		"Sweet Old Customer": That's so sweet of you! Are you sure?
 	- Don't worry about it.
@@ -74,7 +75,7 @@ elif {dial} == 2.0:
 		Clementine: You receive $0.
 	- Thanks again.
 		[signal arg="orange"]
-		"Pizza Courier": Thanks again, Ma'am. Enjoy your pizza.
+		"Pizza Courier": Thanks again, ma'am. Enjoy your pizza.
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- I'll make due...
@@ -122,7 +123,7 @@ elif {dial} == 5.0:
 		set {tipTotal} += 1.37
 	- Enjoy your pizza.
 		[signal arg="green"]
-		"Pizza Courier": Enjoy your pizza, Ma'am.
+		"Pizza Courier": Enjoy your pizza, ma'am.
 		Clementine: You receive $2.37.
 		set {tipTotal} += 2.37
 	- Just one?
@@ -130,6 +131,7 @@ elif {dial} == 5.0:
 		"Pizza Courier": One dollar's not going to help...
 		Clementine: You receive $2.37.
 		set {tipTotal} += 2.37
-[sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[music fade="0.0" volume="0.0"]
 [wait time="2.0"]
 [signal arg="nextInteraction"]

@@ -1,7 +1,8 @@
-[sound path="res://Sounds/door-bell-sound-99933.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
 [wait time="1.0"]
-[sound path="res://Sounds/dorm-door-opening-6038.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
 [wait time="0.5"]
+[music path="res://Sounds/Music/Dog Music.ogg" fade="0.0" volume="0.0"]
 "Good Dog": Woof!
 if {dial} < 3.0:
 	- Who's a good dog?
@@ -129,6 +130,7 @@ elif {dial} == 5.0:
 		"Pizza Courier": Take the pizza, just please don't hurt me!
 		Clementine: You receive $1.
 		set {tipTotal} += 1.0
-[sound path="res://Sounds/door-close-79921.mp3" volume="0.0"]
+[sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[music fade="0.0" volume="0.0"]
 [wait time="2.0"]
 [signal arg="nextInteraction"]

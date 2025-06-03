@@ -8,9 +8,9 @@
 "sound_moods": {},
 "style": "Character_Style"
 },
-&"default_portrait": "Aunt_May(002F)",
+&"default_portrait": "Sweet Old Lady Customer",
 &"description": "",
-&"display_name": "Sweet, Old Customer",
+&"display_name": "SWEET, OLD CUSTOMER",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
@@ -18,6 +18,69 @@
 "Aunt_May(002F)": {
 "export_overrides": {
 "image": "\"res://Characters/Character Portraits/Sweet Old Lady 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Dog Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Drunk Guy": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Drunk Guy.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Pizza Courier": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Pizza Courier.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Pizza Courier 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Pizza Courier 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Rich Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Rich Customer.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Sweet Old Lady 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Sweet Old Lady 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Sweet Old Lady Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Sweet Old Lady Customer.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

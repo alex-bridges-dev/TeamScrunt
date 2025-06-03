@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c2uvk78x05j17"
+path="res://.godot/imported/Kid Music.ogg-8f9046fc969459b62b0c203151494653.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sounds/Music/Kid Music.ogg"
+dest_files=["res://.godot/imported/Kid Music.ogg-8f9046fc969459b62b0c203151494653.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

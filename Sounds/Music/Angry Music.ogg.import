@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dl8pkjvvkie4q"
+path="res://.godot/imported/Angry Music.ogg-88a94e5bedc001ac2b682f3f1e861857.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sounds/Music/Angry Music.ogg"
+dest_files=["res://.godot/imported/Angry Music.ogg-88a94e5bedc001ac2b682f3f1e861857.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
