@@ -1,2 +1,3 @@
 TestNPC: The end!
-[signal arg="exitGame"]
+[wait_input]
+jump mainMenu/
