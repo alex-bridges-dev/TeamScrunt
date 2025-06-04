@@ -1,3 +1,4 @@
 TestNPC: The end!
 [wait_input]
+set {interactions} = 0
 jump mainMenu/
