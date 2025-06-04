@@ -19,5 +19,6 @@ elif {dial} > 3.0:
 	- green
 		[signal arg="green"]
 	- blue
-		[signal arg = "blue"]
+		[signal arg="blue"]
+set {interactions} += 1.0
 [signal arg="nextInteraction"]

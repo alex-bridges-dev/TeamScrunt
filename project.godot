@@ -48,6 +48,7 @@ layout/default_style="res://Styles/Clem_Style.tres"
 glossary/default_case_sensitive=true
 variables={
 "dial": 3,
+"interactions": 0,
 "nextInteraction": 0,
 "playerName": "default",
 "randomVariable": "\"randomVariable\"",
@@ -73,6 +74,20 @@ choices/reveal_by_input=false
 save/autosave_delay=60.0
 save/encryption_on_exports_only=true
 text/autopauses={}
+save/autosave=true
+history/simple_history_save=true
+history/simple_history_enabled=true
+history/full_history_enabled=true
+history/full_history_save=true
+history/visited_event_history_enabled=true
+history/save_on_autosave=true
+history/save_on_save=true
+translation/enabled=false
+translation/original_locale="en"
+translation/file_mode=1
+translation/translation_folder=""
+translation/save_mode=0
+translation/add_separator=false
 
 [display]
 
