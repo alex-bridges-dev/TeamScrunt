@@ -1,23 +1,137 @@
-TestNPC: This is scene 5.
+[sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
+[wait time="0.5"]
+[music path="res://Sounds/Music/Rich Customer Music.ogg" fade="0.0" volume="0.0"]
+"Rich Customer": You didn't walk on my grass, did you?
 if {dial} < 3.0:
-	- red
+	- So what?
 		[signal arg="red"]
-	- orange
+		"Pizza Courier": So what if I did?
+		Clementine: The customer didn't like that.
+		"Rich Customer": You need to show some respect for people's private property.
+	- No, ma'am.
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": No, ma'am, I did not walk on the grass
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+	- I don't think so.
 		[signal arg="yellow"]
+		"Pizza Courier": Uh, no...
+		"Pizza Courier": I don't think so.
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
 elif {dial} == 3.0:
-	- orange
+	- No, ma'am.
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": No, ma'am, I did not walk on the grass
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+	- I don't think so.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Uh, no...
+		"Pizza Courier": I don't think so.
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+	- It's just grass.
 		[signal arg="green"]
+		"Pizza Courier": I don't know. It's just grass.
+		Clementine: The customer didn't like that.
+		"Rich Customer": You need to show some respect for people's private property.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
 elif {dial} > 3.0:
-	- yellow
+	- I don't think so.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Uh, no...
+		"Pizza Courier": I don't think so.
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+	- It's just grass.
 		[signal arg="green"]
-	- blue
-		[signal arg = "blue"]
+		"Pizza Courier": I don't know. It's just grass.
+		Clementine: The customer didn't like that.
+		"Rich Customer": You need to show some respect for people's private property.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+	- I would never!
+		[signal arg="blue"]
+		"Pizza Courier": Oh, n-no! I would never do that!
+		Clementine: The customer is skeptical.
+		"Rich Customer": The lawn was very expensive, I don't want people walking on it.
+if {dial} == 1.0:
+	- Yeah, right.
+		[signal arg="red"]
+		"Pizza Courier": Oh yeah? I don't respect you OR your grass!
+		Clementine: You receive $0.
+	- I respect the grass, totally.
+		[signal arg="orange"]
+		"Pizza Courier": You're right, I respect the expensive grass.
+		Clementine: You receive $0.
+	- Sorry.
+		[signal arg="yellow"]
+		"Pizza Courier": You're right. Sorry.
+		Clementine: You receive $0.
+if {dial} == 2.0:
+	- I didn't walk on it.
+		[signal arg="red"]
+		"Pizza Courier": I already told you, I didn't walk on it.
+		Clementine: You receive $0.
+	- Expensive grass, got it.
+		[signal arg="orange"]
+		"Pizza Courier": The grass is expensive, got it.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- I won't.
+		[signal arg="yellow"]
+		"Pizza Courier": Okay, I won't.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+if {dial} == 3.0:
+	- Expensive grass, got it.
+		[signal arg="orange"]
+		"Pizza Courier": The grass is expensive, got it.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- I won't.
+		[signal arg="yellow"]
+		"Pizza Courier": Okay, I won't.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Whatever.
+		[signal arg="green"]
+		"Pizza Courier": Whatever you say, lady.
+		Clementine: You receive $0.
+if {dial} == 4.0:
+	- I won't.
+		[signal arg="yellow"]
+		"Pizza Courier": Okay, I won't.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- Whatever.
+		[signal arg="green"]
+		"Pizza Courier": Whatever you say, lady.
+		Clementine: You receive $0.
+	- Please forgive me.
+		[signal arg="blue"]
+		"Pizza Courier": You're right.
+		"Pizza Courier": Please forgive me; I'll never walk on the grass again.
+		Clementine: You receive $0.
+if {dial} == 5.0:
+	- I won't.
+		[signal arg="yellow"]
+		"Pizza Courier": Okay, I won't.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- I didn't.
+		[signal arg="green"]
+		"Pizza Courier": Well, I didn't walk on it.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+	- You're right.
+		[signal arg="blue"]
+		"Pizza Courier": You're absolutely right! I would never, ever walk on the grass.
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+[sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[music fade="0.0" volume="0.0"]
+[wait time="2.0"]
 [signal arg="nextInteraction"]

@@ -96,7 +96,7 @@ elif {dial} == 2.0:
 elif {dial} == 3.0:
 	- Thanks!
 		[signal arg="orange"]
-		"Pizza Courier": Thanks a lot!
+		"Pizza Courier": Okay, thanks!
 		Clementine: You receive $12.53.
 		set {tipTotal} += 12.53
 	- Enjoy.
