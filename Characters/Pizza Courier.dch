@@ -5,18 +5,7 @@
 &"color": Color(1, 1, 1, 1),
 &"custom_info": {
 "sound_mood_default": "Mood 1",
-"sound_moods": {
-"Mood 1": {
-"mode": 0,
-"name": "Mood 1",
-"pitch_base": 0.6,
-"pitch_variance": 0.0,
-"skip_characters": 0.0,
-"sound_path": "res://Sounds/SFX/Menu_Sounds_V2_Modern_HOVER.mp3",
-"volume_base": 0.0,
-"volume_variance": 0.0
-}
-},
+"sound_moods": {},
 "style": "Character_Style"
 },
 &"default_portrait": "Pizza Courier",
