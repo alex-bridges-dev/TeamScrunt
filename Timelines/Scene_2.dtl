@@ -3,65 +3,65 @@
 [sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
 [wait time="0.5"]
 [music path="res://Sounds/Music/Angry Music.ogg" fade="0.0" volume="0.0"]
-TestNPC: Did you bring my extra sauce??
+"Ill Tempered Customer": Did you bring my extra sauce??
 if {dial} < 3.0:
 	- Dude, it's right here.
 		[signal arg="red"]
 		"Pizza Courier": Yeah, it's right here in this container...
 		"Pizza Courier": Right on top of the box.
 		Clementine: The customer doesn't like your tone.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: I know it was you who took it! Bet you didn't think I'd catch on, did you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": I know it was you who took it! Bet you didn't think I'd catch on, did you?
 	- Sure did!
 		[signal arg="orange"]
 		"Pizza Courier": I've got your sauce right here for you.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 elif {dial} == 3.0:
 	- Sure did!
 		[signal arg="orange"]
 		"Pizza Courier": I've got your sauce right here for you.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 	- I brought it.
 		[signal arg="green"]
 		"Pizza Courier": One extra side of sauce, as requested.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 elif {dial} > 3.0:
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 	- I brought it.
 		[signal arg="green"]
 		"Pizza Courier": One extra side of sauce, as requested.
 		Clementine: The customer is suspicious.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
-		TestNPC: Someone took it! Was it you?
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Someone took it! Was it you?
 	- Of course, sir!
 		[signal arg="blue"]
 		"Pizza Courier": Don't worry, sir, I brought it!
 		"Pizza Courier": One side of extra sauce, just like it says on the receipt.
 		Clementine: The customer is unmoved.
-		TestNPC: Last time, I paid for extra sauce but I never got any.
+		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
 if {dial} == 1.0:
 	- You caught me!
 		[signal arg="red"]

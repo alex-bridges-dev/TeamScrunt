@@ -25,6 +25,7 @@ directories/dch_directory={
 "Clementine": "res://Characters/Clementine.dch",
 "Disheveled Customer": "res://Characters/Disheveled Customer.dch",
 "Good Dog": "res://Characters/Good Dog.dch",
+"Ill Tempered Customer": "res://Characters/Ill Tempered Customer.dch",
 "Pizza Courier": "res://Characters/Pizza Courier.dch",
 "Rich Customer": "res://Characters/Rich Customer.dch",
 "Sweet Old Customer": "res://Characters/Sweet Old Customer.dch",
