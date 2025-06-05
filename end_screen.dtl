@@ -1,4 +1,6 @@
 TestNPC: The end!
 [wait_input]
-set {interactions} = 0
+[signal arg="graph"]
+[wait_input]
+[signal arg="clearGraph"]
 jump mainMenu/
