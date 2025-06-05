@@ -4,7 +4,7 @@
 &"_translation_id": "",
 &"color": Color(1, 1, 1, 1),
 &"custom_info": {
-"sound_mood_default": "",
+"sound_mood_default": "Mood 1",
 "sound_moods": {},
 "style": "Character_Style"
 },
@@ -40,7 +40,8 @@
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
-"scene": ""
+"scene": "",
+"sound_mood": "Mood 1"
 },
 "Pizza Courier 01": {
 "export_overrides": {
