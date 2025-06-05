@@ -2,6 +2,8 @@ extends Node2D
 
 # An array of interactions. A 0 indicates that an interaction has not happened yet. 
 var interactions = [0,0,0,0,0,0,0,0]
+var choices = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+var nextChoice = 0
 var numInteract = 1
 
 func _ready():
@@ -27,18 +29,28 @@ func _signal(argument: String):
 			get_tree().quit()
 		"red":
 			colorVal = 1
+			choices[nextChoice] = colorVal
+			nextChoice += 1
 			_updateDial(colorVal)
 		"orange":
 			colorVal = 2
+			choices[nextChoice] = colorVal
+			nextChoice += 1
 			_updateDial(colorVal)
 		"yellow":
 			colorVal = 3
+			choices[nextChoice] = colorVal
+			nextChoice += 1
 			_updateDial(colorVal)
 		"green":
 			colorVal = 4
+			choices[nextChoice] = colorVal
+			nextChoice += 1
 			_updateDial(colorVal)
 		"blue":
 			colorVal = 5
+			choices[nextChoice] = colorVal
+			nextChoice += 1
 			_updateDial(colorVal)
 		"nextInteraction":
 			_nextInteraction()
@@ -114,14 +126,14 @@ func _nextInteraction():
 
 # Draws a graph of the player's decisions throughout the story.
 func _drawGraph():
-	var my_plot = $Control/Graph2D.add_plot_item("Choices", Color.WHITE, 1.0)
-	for x in range(0, 11, 1):
-		var y = randf_range(0.0, 1.0)
+	var my_plot = $Control/Graph2D.add_plot_item("Choices", Color.WHITE,1.0)
+	var x = 0
+	while(x < 16):
+		var y = choices[x]
+		print(str(x) + "," + str(y))
 		my_plot.add_point(Vector2(x, y))
+		x += 1
 	$Control/Graph2D.grid_vertical_color = Color.WHITE
 	$Control/Graph2D.grid_horizontal_color = Color.WHITE
-	$Control/Graph2D.grid_horizontal_visible = true
-	$Control/Graph2D.grid_vertical_visible = true
 	$Control/Graph2D.visible = true
-
 	pass

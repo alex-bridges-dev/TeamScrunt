@@ -70,7 +70,7 @@ if {dial} == 1.0:
 		[signal arg="yellow"]
 		"Pizza Courier": You're right. Sorry.
 		Clementine: You receive $0.
-if {dial} == 2.0:
+elif {dial} == 2.0:
 	- I didn't walk on it.
 		[signal arg="red"]
 		"Pizza Courier": I already told you, I didn't walk on it.
@@ -84,8 +84,8 @@ if {dial} == 2.0:
 		[signal arg="yellow"]
 		"Pizza Courier": Okay, I won't.
 		Clementine: You receive $1.
-		set {tipTotal} += 1.0
-if {dial} == 3.0:
+		Clementine: You receive $1.
+elif {dial} == 3.0:
 	- Expensive grass, got it.
 		[signal arg="orange"]
 		"Pizza Courier": The grass is expensive, got it.
@@ -100,7 +100,7 @@ if {dial} == 3.0:
 		[signal arg="green"]
 		"Pizza Courier": Whatever you say, lady.
 		Clementine: You receive $0.
-if {dial} == 4.0:
+elif {dial} == 4.0:
 	- I won't.
 		[signal arg="yellow"]
 		"Pizza Courier": Okay, I won't.
@@ -115,7 +115,7 @@ if {dial} == 4.0:
 		"Pizza Courier": You're right.
 		"Pizza Courier": Please forgive me; I'll never walk on the grass again.
 		Clementine: You receive $0.
-if {dial} == 5.0:
+elif {dial} == 5.0:
 	- I won't.
 		[signal arg="yellow"]
 		"Pizza Courier": Okay, I won't.

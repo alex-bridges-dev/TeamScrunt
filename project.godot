@@ -89,6 +89,9 @@ translation/file_mode=1
 translation/translation_folder=""
 translation/save_mode=0
 translation/add_separator=false
+animations/join_default="Instant In"
+choices/def_false_behaviour=1
+animations/leave_default="Instant Out"
 
 [display]
 
