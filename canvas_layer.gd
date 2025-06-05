@@ -3,7 +3,8 @@ extends CanvasLayer
 
 func _process(delta: float) -> void:
 	if(Dialogic.VAR.interactions > 0 && Dialogic.VAR.interactions < 8):
-		label.text = "Tips: $" + str(Dialogic.VAR.tipTotal)
+		label.add_theme_font_size_override("font_size",36)
+		label.text = "TIPS: $" + str(Dialogic.VAR.tipTotal)
 	if(Dialogic.VAR.interactions >= 8):
 		label.text = ""
 	

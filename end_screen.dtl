@@ -1,4 +1,5 @@
 TestNPC: The end!
+[background arg="res://Background Images/maxresdefault.jpg" fade="0.0"]
 [wait_input]
 [signal arg="graph"]
 [wait_input]

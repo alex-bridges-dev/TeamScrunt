@@ -74,17 +74,17 @@ func _updateDial(choice):
 # It will not visit the same interaction twice.
 func _nextInteraction():
 	interactions[0] = 1
-	if (numInteract >= 8):
+	if (numInteract >= 7):
 		print("endGame")
 		Dialogic.start_timeline("end_screen")
 		
 	# Randomized next scene logic.
-	var random = randi_range(1,8)
-	while (interactions[random - 1] != 0 && numInteract < 8):
-		random = randi_range(1,8)
+	var random = randi_range(1,7)
+	while (interactions[random - 1] != 0 && numInteract < 7):
+		random = randi_range(1,7)
 		print("generating new random number...")
 		print(random)
-	if (numInteract < 8):
+	if (numInteract < 7):
 		print("random number:")
 		print(random)
 		match random:
@@ -115,10 +115,6 @@ func _nextInteraction():
 			7:
 				Dialogic.start_timeline("Scene_7")
 				interactions[6] = 1
-				numInteract += 1
-			8:
-				Dialogic.start_timeline("Scene_8")
-				interactions[7] = 1
 				numInteract += 1
 	print("Interactions: ")
 	print(numInteract)
