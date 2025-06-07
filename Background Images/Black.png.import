@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbkp5cg4rb0dy"
-path="res://.godot/imported/Pizza Courier 01.png-caa0953ec3fa55b10c592096abe6972c.ctex"
+uid="uid://bw8g4u24iuyyw"
+path="res://.godot/imported/Black.png-d23daf34e9328027f43a711feb0c1b92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Characters/Character Portraits/Pizza Courier 01.png"
-dest_files=["res://.godot/imported/Pizza Courier 01.png-caa0953ec3fa55b10c592096abe6972c.ctex"]
+source_file="res://Background Images/Black.png"
+dest_files=["res://.godot/imported/Black.png-d23daf34e9328027f43a711feb0c1b92.ctex"]
 
 [params]
 

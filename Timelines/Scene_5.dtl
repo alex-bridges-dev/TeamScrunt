@@ -1,6 +1,7 @@
 [sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
 [wait time="1.0"]
 [sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
+[background arg="res://Background Images/Door Background.png" fade="1.0"]
 [wait time="0.5"]
 [music path="res://Sounds/Music/Rich Customer Music.ogg" fade="0.0" volume="0.0"]
 "Rich Customer": You didn't walk on my grass, did you?
@@ -132,6 +133,7 @@ elif {dial} == 5.0:
 		Clementine: You receive $1.
 		set {tipTotal} += 1.0
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[background arg="res://Background Images/Black.png" fade="1.0"]
 [music fade="0.0" volume="0.0"]
 [wait time="2.0"]
 set {interactions} += 1.0

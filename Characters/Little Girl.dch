@@ -1,0 +1,101 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(1, 1, 1, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "NPC_Style"
+},
+&"default_portrait": "Little Girl",
+&"description": "",
+&"display_name": "LITTLE GIRL",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"Angry(1)": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Angry(1).png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Dog Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Dog Customer.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Drunk Guy": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Drunk Guy.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Ill-Tempered": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Ill-Tempered.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Little Girl": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Little Girl.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Pizza Courier": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Pizza Courier.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Rich Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Rich Customer.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Sweet Old Lady 01": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Sweet Old Lady 01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Sweet Old Lady Customer": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Sweet Old Lady Customer.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

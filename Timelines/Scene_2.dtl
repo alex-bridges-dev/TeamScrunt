@@ -1,67 +1,68 @@
 [sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
 [wait time="1.0"]
 [sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
+[background arg="res://Background Images/Door Background.png" fade="1.0"]
 [wait time="0.5"]
 [music path="res://Sounds/Music/Angry Music.ogg" fade="0.0" volume="0.0"]
-"Ill Tempered Customer": Did you bring my extra sauce??
+"Paranoid Customer": Did you bring my extra sauce??
 if {dial} < 3.0:
 	- Dude, it's right here.
 		[signal arg="red"]
 		"Pizza Courier": Yeah, it's right here in this container...
 		"Pizza Courier": Right on top of the box.
 		Clementine: The customer doesn't like your tone.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": I know it was you who took it! Bet you didn't think I'd catch on, did you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": I know it was you who took it! Bet you didn't think I'd catch on, did you?
 	- Sure did!
 		[signal arg="orange"]
 		"Pizza Courier": I've got your sauce right here for you.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 elif {dial} == 3.0:
 	- Sure did!
 		[signal arg="orange"]
 		"Pizza Courier": I've got your sauce right here for you.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 	- I brought it.
 		[signal arg="green"]
 		"Pizza Courier": One extra side of sauce, as requested.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 elif {dial} > 3.0:
 	- Yep, here it is.
 		[signal arg="yellow"]
 		"Pizza Courier": Your sauce is right here on top.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 	- I brought it.
 		[signal arg="green"]
 		"Pizza Courier": One extra side of sauce, as requested.
 		Clementine: The customer is suspicious.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
-		"Ill Tempered Customer": Someone took it! Was it you?
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Someone took it! Was it you?
 	- Of course, sir!
 		[signal arg="blue"]
 		"Pizza Courier": Don't worry, sir, I brought it!
 		"Pizza Courier": One side of extra sauce, just like it says on the receipt.
 		Clementine: The customer is unmoved.
-		"Ill Tempered Customer": Last time, I paid for extra sauce but I never got any.
+		"Paranoid Customer": Last time, I paid for extra sauce but I never got any.
 if {dial} == 1.0:
 	- You caught me!
 		[signal arg="red"]
@@ -132,6 +133,7 @@ elif {dial} == 5.0:
 		Clementine: You lose $1.
 		set {tipTotal} -= 1.0
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[background arg="res://Background Images/Black.png" fade="1.0"]
 [music fade="0.0" volume="0.0"]
 [wait time="2.0"]
 set {interactions} += 1.0

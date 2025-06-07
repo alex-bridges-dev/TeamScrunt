@@ -15,6 +15,15 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"Angry(1)": {
+"export_overrides": {
+"image": "\"res://Characters/Character Portraits/Angry(1).png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Dog Customer": {
 "export_overrides": {
 "image": "\"res://Characters/Character Portraits/Dog Customer.png\""
@@ -36,16 +45,6 @@
 "Pizza Courier": {
 "export_overrides": {
 "image": "\"res://Characters/Character Portraits/Pizza Courier.png\""
-},
-"mirror": false,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": "",
-"sound_mood": "Mood 1"
-},
-"Pizza Courier 01": {
-"export_overrides": {
-"image": "\"res://Characters/Character Portraits/Pizza Courier 01.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),

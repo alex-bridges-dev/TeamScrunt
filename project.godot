@@ -26,10 +26,11 @@ directories/dch_directory={
 "Disheveled Customer": "res://Characters/Disheveled Customer.dch",
 "Good Dog": "res://Characters/Good Dog.dch",
 "Ill Tempered Customer": "res://Characters/Ill Tempered Customer.dch",
+"Little Girl": "res://Characters/Little Girl.dch",
+"Paranoid Customer": "res://Characters/Paranoid Customer.dch",
 "Pizza Courier": "res://Characters/Pizza Courier.dch",
 "Rich Customer": "res://Characters/Rich Customer.dch",
 "Sweet Old Customer": "res://Characters/Sweet Old Customer.dch",
-"TestNPC": "res://Characters/TestNPC.dch",
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
