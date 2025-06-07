@@ -3,7 +3,7 @@
 	Clementine: No save file found...
 	jump 
 - New Game
-	jump Scene_1/
+	jump Intro/
 - Exit Game
 	[wait time="0.2"]
 	[signal arg="exitGame"]

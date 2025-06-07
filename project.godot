@@ -26,6 +26,7 @@ directories/dch_directory={
 "Disheveled Customer": "res://Characters/Disheveled Customer.dch",
 "Good Dog": "res://Characters/Good Dog.dch",
 "Ill Tempered Customer": "res://Characters/Ill Tempered Customer.dch",
+"Intro": "res://Characters/Intro.dch",
 "Little Girl": "res://Characters/Little Girl.dch",
 "Paranoid Customer": "res://Characters/Paranoid Customer.dch",
 "Pizza Courier": "res://Characters/Pizza Courier.dch",
@@ -34,6 +35,7 @@ directories/dch_directory={
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
+"Intro": "res://Timelines/Intro.dtl",
 "Scene_1": "res://Timelines/Scene_1.dtl",
 "Scene_2": "res://Timelines/Scene_2.dtl",
 "Scene_3": "res://Timelines/Scene_3.dtl",
@@ -44,7 +46,7 @@ directories/dtl_directory={
 "end_screen": "res://end_screen.dtl",
 "mainMenu": "res://Timelines/mainMenu.dtl"
 }
-layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres", "res://Graph2D.tres", "res://NPC_Style.tres"]
+layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres", "res://Graph2D.tres", "res://NPC_Style.tres", "res://Styles/Intro_Style.tres"]
 layout/default_style="res://Styles/Clem_Style.tres"
 glossary/default_case_sensitive=true
 variables={

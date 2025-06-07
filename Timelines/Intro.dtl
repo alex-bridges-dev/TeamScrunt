@@ -1,0 +1,9 @@
+[history action="resume"]
+set {interactions} = 1.0
+set {tipTotal} = 0
+set {dial} = 3.0
+[background arg="res://Background Images/Black.png" fade="0.0"]
+Intro: No AI in this game.
+Intro: You livelihood depends on the kindness of strangers.
+Intro: Choose your words wisely.
+[signal arg="nextInteraction"]
