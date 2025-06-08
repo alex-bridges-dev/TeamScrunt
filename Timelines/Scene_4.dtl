@@ -76,8 +76,6 @@ if {dial} == 1.0:
 		[signal arg="yellow"]
 		"Pizza Courier": Here's your pizza. Enjoy.
 		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
-		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
 elif {dial} == 2.0:
 	- Put on some pants.
@@ -89,8 +87,6 @@ elif {dial} == 2.0:
 		[signal arg="orange"]
 		"Pizza Courier": Have a good night!
 		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
-		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
 	- Haha...
 		[signal arg="yellow"]
@@ -98,24 +94,20 @@ elif {dial} == 2.0:
 		"Pizza Courier": Bye.
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
 elif {dial} == 3.0:
 	- Thanks!
 		[signal arg="orange"]
 		"Pizza Courier": Okay, thanks!
 		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
+		set {tipTotal} += 12.55
 	- Enjoy.
 		[signal arg="yellow"]
 		"Pizza Courier": Have a good one. Enjoy.
 		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
+		set {tipTotal} += 12.55
 	- Bye.
 		[signal arg="green"]
 		"Pizza Courier": Okay, bye.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
 elif {dial} == 4.0:
@@ -134,8 +126,6 @@ elif {dial} == 4.0:
 		"Pizza Courier": I...um...please just take your pizza.
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
 elif {dial} == 5.0:
 	- Here's your pizza.
 		[signal arg="yellow"]
@@ -150,8 +140,6 @@ elif {dial} == 5.0:
 	- I can't look at you.
 		[signal arg="blue"]
 		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.57
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
