@@ -1,8 +1,0 @@
-[background arg="res://Background Images/Black.png" fade="0.5"]
-The end!
-[wait_input]
-[background fade="0.5"]
-[signal arg="graph"]
-[wait_input]
-[signal arg="clearGraph"]
-jump mainMenu/

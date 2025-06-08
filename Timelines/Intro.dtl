@@ -4,7 +4,9 @@ set {tipTotal} = 0
 set {dial} = 3.0
 set {firstInteract} = false
 [background arg="res://Background Images/Black.png" fade="0.0"]
-Intro: No AI in this game.
-Intro: You livelihood depends on the kindness of strangers.
-Intro: Choose your words wisely.
+Intro: This game was made without generative AI by Chloe Bridges, Mike McGee, Alex Bridges, and Emilee Kieffer.
+[wait time="2.0"]
+Intro: Your livelihood is dependent on the generosity of strangers.
+Intro: Your choices—whether you decide to be submissive, passive-aggressive, ineffectual, confident, or assertive—determine which options will be available to you during your ongoing interactions with them.
+Intro: Choose your words accordingly.
 [signal arg="nextInteraction"]

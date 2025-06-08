@@ -43,7 +43,7 @@ directories/dtl_directory={
 "Scene_5": "res://Timelines/Scene_5.dtl",
 "Scene_6": "res://Timelines/Scene_6.dtl",
 "Scene_7": "res://Timelines/Scene_7.dtl",
-"end_screen": "res://end_screen.dtl",
+"end_screen": "res://Timelines/end_screen.dtl",
 "mainMenu": "res://Timelines/mainMenu.dtl"
 }
 layout/style_list=["res://Styles/Clem_Style.tres", "res://Styles/Character_Style.tres", "res://Graph2D.tres", "res://NPC_Style.tres", "res://Styles/Intro_Style.tres"]
