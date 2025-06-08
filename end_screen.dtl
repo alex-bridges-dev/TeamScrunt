@@ -1,6 +1,5 @@
 [background fade="0.0"]
-The end!
-[wait_input]
+Intro: The end!
 [signal arg="graph"]
 [wait_input]
 [signal arg="clearGraph"]

@@ -85,7 +85,7 @@ elif {dial} == 2.0:
 		"Pizza Courier": There was a road closure. They didn't know that there would be traffic.
 		Clementine: You receive $3.14.
 		set {tipTotal} += 3.14
-elif {tipTotal} == 3.0:
+elif {dial} == 3.0:
 	- There was nothing I could do.
 		[signal arg="orange"]
 		"Pizza Courier": I can't help that there was traffic.

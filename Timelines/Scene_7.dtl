@@ -4,27 +4,139 @@
 [background arg="res://Background Images/Door Background.png" fade="1.0"]
 [wait time="0.5"]
 [music path="res://Sounds/Music/Kid Music.ogg" fade="0.0" volume="0.0"]
-This is scene 7.
+"Little Girl": I'll take that.
+"Little Girl": Okay, thanks, bye.
 if {dial} < 3.0:
-	- red
+	- Pay up, little girl.
 		[signal arg="red"]
-	- orange
+		"Pizza Courier": Hold on, there's no tip here.
+		"Pizza Courier": You better pay up, little girl.
+		Clementine: The customer took offense to that.
+		"Little Girl": You don't tell me what to do, pizza boy!
+		"Little Girl": Now, get out of here before I make you leave!
+	- Where's the tip?
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Wait, where's the tip?
+		Clementine: The customer is annoyed.
+		"Little Girl": I already paid for the pizza. If you want a handout, go ask someone else.
+	- Did you order this?
 		[signal arg="yellow"]
+		"Pizza Courier": Are you the one who ordered this pizza?
+		Clementine: The customer is annoyed.
+		"Little Girl": What do you care, pizza boy?
 elif {dial} == 3.0:
-	- orange
+	- Where's the tip?
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Wait, where's the tip?
+		Clementine: The customer is annoyed.
+		"Little Girl": I already paid for the pizza. If you want a handout, go ask someone else.
+	- Did you order this?
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Are you the one who ordered this pizza?
+		Clementine: The customer is annoyed.
+		"Little Girl": What do you care, pizza boy?
+	- Hold on.
 		[signal arg="green"]
+		"Pizza Courier": Hold on.
+		"Pizza Courier": Where's the tip?
+		Clementine: The customer is annoyed.
+		"Little Girl": I don't know what you're talking about.
 elif {dial} > 3.0:
-	- yellow
+	- Did you order this?
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Are you the one who ordered this pizza?
+		Clementine: The customer is annoyed.
+		"Little Girl": What do you care, pizza boy?
+	- Hold on.
 		[signal arg="green"]
-	- blue
+		"Pizza Courier": Hold on.
+		"Pizza Courier": Where's the tip?
+		Clementine: The customer is annoyed.
+		"Little Girl": I don't know what you're talking about.
+	- No tip?!
 		[signal arg="blue"]
+		"Pizza Courier": Wait...no tip?!
+		"Pizza Courier": Please give me something, I'm begging you!
+		Clementine: The customer finds you offputting.
+		"Little Girl": Okay, okay, fine! Stop crying, already.
+if {dial} == 1.0:
+	- Watch yourself!
+		[signal arg="red"]
+		"Pizza Courier": You better watch it, little girl!
+		Clementine: You receive $0.
+	- Oh, I'm so scared.
+		[signal arg="orange"]
+		"Pizza Courier": Oh, wow, I'm really scared.
+		Clementine: You receive $0.
+	- Whatever.
+		[signal arg="yellow"]
+		"Pizza Courier": Ugh, whatever. Enjoy your pizza.
+		Clementine: You receive $0.
+elif {dial} == 2.0:
+	- Watch yourself!
+		[signal arg="red"]
+		"Pizza Courier": You better watch it, little girl!
+		Clementine: You receive $0.
+	- Don't be disrespectful.
+		[signal arg="orange"]
+		"Pizza Courier": You shouldn't talk to people like that, little girl. It's disrespectful.
+		Clementine: You receive $0.
+	- It's polite to tip.
+		[signal arg="yellow"]
+		"Pizza Courier": When you order a pizza, you're supposed to tip the person who delivers it.
+		"Pizza Courier": It's the polite thing to do.
+		Clementine: You receive $6.
+		set {tipTotal} += 6.0
+elif {dial} == 3.0:
+	- Don't be disrespectful.
+		[signal arg="orange"]
+		"Pizza Courier": You shouldn't talk to people like that, little girl. It's disrespectful.
+		Clementine: You receive $0.
+	- Just asking.
+		[signal arg="yellow"]
+		"Pizza Courier": I'm just asking. I want to make sure it gets delivered to the right person.
+		Clementine: You receive $0.
+	- How about a tip?
+		[signal arg="green"]
+		"Pizza Courier": Fine, how about a tip, then?
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+elif {dial} == 4.0:
+	- It's polite to tip.
+		[signal arg="yellow"]
+		"Pizza Courier": When you order a pizza, you're supposed to tip the person who delivers it.
+		"Pizza Courier": It's the polite thing to do.
+		Clementine: You receive $6.
+		set {tipTotal} += 6.0
+	- I think you do.
+		[signal arg="green"]
+		"Pizza Courier": I think you know exactly what I'm talking about.
+		Clementine: You receive $6.
+		set {tipTotal} += 6.0
+	- Please tip me.
+		[signal arg="blue"]
+		"Pizza Courier": Please give me a tip...I don't know what I'll do if you don't!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+elif {dial} == 5.0:
+	- That's better.
+		[signal arg="yellow"]
+		"Pizza Courier": Phew, that's better. Thank you.
+		Clementine: You receive $6.
+		set {tipTotal} += 6.0
+	- Enjoy.
+		[signal arg="green"]
+		"Pizza Courier": Enjoy your pizza.
+		Clementine: You receive $6.
+		set {tipTotal} += 6.0
+	- Thank you!
+		[signal arg="blue"]
+		"Pizza Courier": Thank you, little girl! Thank you, thank you, thank you!
+		Clementine: You receive $1.
+		set {tipTotal} += 1.0
+[sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[background arg="res://Background Images/Black.png" fade="1.0"]
+[music fade="0.0" volume="0.0"]
+[wait time="2.0"]
 set {interactions} += 1.0
 [signal arg="nextInteraction"]
