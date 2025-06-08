@@ -79,16 +79,6 @@ if {dial} == 1.0:
 		set {tipTotal} += 12.57
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
-	- I know what you mean.
-		[signal arg="orange"]
-		"Pizza Courier": Yeah, totally. I know what you mean.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
-	- Enjoy your pizza.
-		[signal arg="yellow"]
-		"Pizza Courier": Here's your pizza. Enjoy.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
 elif {dial} == 2.0:
 	- Put on some pants.
 		[signal arg="red"]
@@ -128,16 +118,6 @@ elif {dial} == 3.0:
 		set {tipTotal} += 12.57
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
-	- Enjoy.
-		[signal arg="yellow"]
-		"Pizza Courier": Have a good one. Enjoy.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
-	- Bye.
-		[signal arg="green"]
-		"Pizza Courier": Okay, bye.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
 elif {dial} == 4.0:
 	- Enjoy your pizza.
 		[signal arg="yellow"]
@@ -156,16 +136,6 @@ elif {dial} == 4.0:
 		set {tipTotal} += 12.55
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
-	- Sure...
-		[signal arg="green"]
-		"Pizza Courier": Yeah, sure, dude...
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
-	- Please take your pizza.
-		[signal arg="blue"]
-		"Pizza Courier": I...um...please just take your pizza.
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
 elif {dial} == 5.0:
 	- Here's your pizza.
 		[signal arg="yellow"]
@@ -182,16 +152,6 @@ elif {dial} == 5.0:
 		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.57
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
-	- For real?
-		[signal arg="green"]
-		"Pizza Courier": It's your pizza...the one that you ordered?
-		Clementine: You receive $12.55.
-		set {tipTotal} += 12.55
-	- I can't look at you.
-		[signal arg="blue"]
-		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
 		Clementine: You receive $12.55.
 		set {tipTotal} += 12.55
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
