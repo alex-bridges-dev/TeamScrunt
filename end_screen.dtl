@@ -5,5 +5,4 @@ The end!
 [signal arg="graph"]
 [wait_input]
 [signal arg="clearGraph"]
-set {mainMenu} = true
 jump mainMenu/

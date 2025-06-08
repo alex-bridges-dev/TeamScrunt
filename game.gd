@@ -4,7 +4,7 @@ extends Node2D
 var interactions = [0,0,0,0,0,0,0,0]
 var choices = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
 var nextChoice = 0
-var numInteract = 1
+var numInteract = 0
 
 func _ready():
 	$Control/Graph2D.visible = false
@@ -70,22 +70,20 @@ func _updateDial(choice):
 # Leads the player to the next character interaction at random. 
 # It will not visit the same interaction twice.
 func _nextInteraction():
-	#interactions[0] = 1
 	if(Dialogic.VAR.firstInteract == false):
 		Dialogic.VAR.firstInteract = true
-		numInteract = 0
-	# interactions[0] = 1
+		numInteract = 1
 	if (numInteract >= 7):
 		print("endGame")
 		Dialogic.start_timeline("end_screen")
 		
 	# Randomized next scene logic.
 	var random = randi_range(1,7)
-	while (interactions[random - 1] != 0 && numInteract < 7):
+	while (interactions[random - 1] != 0 && numInteract <= 7):
 		random = randi_range(1,7)
 		print("generating new random number...") 
 		print(random)
-	if (numInteract < 7):
+	if (numInteract <= 7):
 		print("random number:")
 		print(random)
 		match random:
