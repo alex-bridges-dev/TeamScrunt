@@ -60,6 +60,10 @@ func _signal(argument: String):
 		"clearGraph":
 				$Control/Graph2D.visible = false
 				$Control/Graph2D.remove_all()
+		"resetInteractions":
+			interactions = [0,0,0,0,0,0,0,0]
+			nextChoice = 0
+			numInteract = 0
 		pass
 
 # Updates the postition of the dial based on the most recent player input. 

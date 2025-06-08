@@ -1,4 +1,5 @@
 [history action="clear"]
+[signal arg="resetInteractions"]
 set {interactions} = 0
 set {tipTotal} = 0
 set {dial} = 3.0
