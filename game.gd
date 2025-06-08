@@ -12,6 +12,10 @@ func _ready():
 	Dialogic.start("mainMenu")
 	pass
 	
+func _input(event):
+		if event.is_action_pressed("ui_cancel"):
+			get_tree().quit()
+	
 
 # Signals a function call or set of operations based on a given string.
 # This is connected to the "Signal" timeline entry within the Dialogic plug-in.

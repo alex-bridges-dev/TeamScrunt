@@ -5,6 +5,7 @@ set {dial} = 3.0
 set {firstInteract} = false
 [background arg="res://Background Images/Black.png" fade="0.0"]
 Intro: This game was made without generative AI by Chloe Bridges, Mike McGee, Alex Bridges, and Emilee Kieffer.
+Intro: You can immediately close out of the game by pressing ESC.
 [wait time="1.0"]
 Intro: Your livelihood is dependent on the generosity of strangers.
 Intro: Your choices—whether you decide to be submissive, passive-aggressive, ineffectual, confident, or assertive—determine which options will be available to you during your ongoing interactions with them.
