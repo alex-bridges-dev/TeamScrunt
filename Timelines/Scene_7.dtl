@@ -1,4 +1,10 @@
-TestNPC: This is scene 7.
+[sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
+[background arg="res://Background Images/Door Background.png" fade="1.0"]
+[wait time="0.5"]
+[music path="res://Sounds/Music/Kid Music.ogg" fade="0.0" volume="0.0"]
+This is scene 7.
 if {dial} < 3.0:
 	- red
 		[signal arg="red"]

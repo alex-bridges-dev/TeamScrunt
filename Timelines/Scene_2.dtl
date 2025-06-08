@@ -3,7 +3,7 @@
 [sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
 [background arg="res://Background Images/Door Background.png" fade="1.0"]
 [wait time="0.5"]
-[music path="res://Sounds/Music/Angry Music.ogg" fade="0.0" volume="0.0"]
+[music path="res://Sounds/Music/Scene 2.ogg" fade="0.0" volume="0.0"]
 "Paranoid Customer": Did you bring my extra sauce??
 if {dial} < 3.0:
 	- Dude, it's right here.
@@ -88,7 +88,8 @@ elif {dial} == 2.0:
 	- It was probably a mistake.
 		[signal arg="yellow"]
 		"Pizza Courier": Sir, it was probably just an innocent mistake.
-		Clementine: You receive $0.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
 elif {dial} == 3.0:
 	- Of course not!
 		[signal arg="orange"]
@@ -97,16 +98,19 @@ elif {dial} == 3.0:
 	- It was probably a mistake.
 		[signal arg="yellow"]
 		"Pizza Courier": Sir, it was probably just an innocent mistake.
-		Clementine: You receive $0.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
 	- It wasn't me.
 		[signal arg="green"]
 		"Pizza Courier": No, sir, it wasn't me.
-		Clementine: You receive $0.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
 elif {dial} == 4.0:
 	- It was probably a mistake.
 		[signal arg="yellow"]
 		"Pizza Courier": Sir, it was probably just an innocent mistake.
-		Clementine: You receive $0.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
 	- It wasn't me.
 		[signal arg="green"]
 		"Pizza Courier": No, sir. Sorry to hear that.
@@ -115,7 +119,8 @@ elif {dial} == 4.0:
 	- N-no, I would never!
 		[signal arg="blue"]
 		"Pizza Courier": No sir, I would never! Please don't tell my boss!
-		Clementine: You receive $0.
+		Clementine: You receive $4.
+		set {tipTotal} += 4.0
 elif {dial} == 5.0:
 	- It was probably a mistake.
 		[signal arg="yellow"]

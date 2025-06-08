@@ -73,7 +73,7 @@ func _updateDial(choice):
 # Leads the player to the next character interaction at random. 
 # It will not visit the same interaction twice.
 func _nextInteraction():
-	interactions[0] = 1
+	# interactions[0] = 1
 	if (numInteract >= 7):
 		print("endGame")
 		Dialogic.start_timeline("end_screen")
