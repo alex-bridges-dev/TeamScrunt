@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="DialogicStyle" load_steps=18 format=3 uid="uid://di7bvuf6nwg15"]
 
 [ext_resource type="Script" uid="uid://bi5swi7f033f1" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="1_ygshl"]
-[ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="2_t7op8"]
+[ext_resource type="PackedScene" uid="uid://2nxw0qvw5oeu" path="res://Background Images/FullBackground/custom_full_background.tscn" id="2_ygshl"]
 [ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="3_freie"]
-[ext_resource type="PackedScene" uid="uid://dfc8ot7piqw7e" path="res://TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="4_ygshl"]
+[ext_resource type="PackedScene" uid="uid://dufqul8b7dgc" path="res://TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="4_ygshl"]
 [ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="5_ceeo7"]
 [ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="6_r4d5t"]
 [ext_resource type="PackedScene" uid="uid://cvgf4c6gg0tsy" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn" id="7_a728v"]
@@ -16,7 +16,7 @@ overrides = {}
 
 [sub_resource type="Resource" id="Resource_2ixka"]
 script = ExtResource("1_ygshl")
-scene = ExtResource("2_t7op8")
+scene = ExtResource("2_ygshl")
 overrides = {}
 
 [sub_resource type="Resource" id="Resource_05mi6"]
@@ -72,4 +72,4 @@ layer_info = {
 }
 base_overrides = {}
 layers = Array[ExtResource("1_ygshl")]([])
-metadata/_latest_layer = "14"
+metadata/_latest_layer = "12"

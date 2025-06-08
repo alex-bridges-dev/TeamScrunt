@@ -51,7 +51,9 @@ layout/default_style="res://Styles/Clem_Style.tres"
 glossary/default_case_sensitive=true
 variables={
 "dial": 3,
+"firstInteract": false,
 "interactions": 0,
+"mainMenu": false,
 "nextInteraction": 0,
 "playerName": "default",
 "randomVariable": "\"randomVariable\"",

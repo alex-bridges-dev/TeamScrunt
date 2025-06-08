@@ -1,10 +1,11 @@
-[gd_scene load_steps=7 format=3 uid="uid://dfc8ot7piqw7e"]
+[gd_scene load_steps=8 format=3 uid="uid://dufqul8b7dgc"]
 
 [ext_resource type="Script" uid="uid://d4npvgp6pye2i" path="res://addons/dialogic/Modules/Character/node_portrait_container.gd" id="1_4jxq7"]
 [ext_resource type="Script" uid="uid://vls40mu4kjbp" path="res://TextboxWithPortrait/speaker_portrait_textbox_layer.gd" id="1_7jt4d"]
 [ext_resource type="Script" uid="uid://q854ldn5inom" path="res://addons/dialogic/Modules/Text/node_name_label.gd" id="2_y0h34"]
 [ext_resource type="Script" uid="uid://cohmt752hfa37" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="3_11puy"]
 [ext_resource type="Script" uid="uid://b21lxex4723rn" path="res://addons/dialogic/Modules/Text/node_type_sound.gd" id="5_sr2qw"]
+[ext_resource type="Script" uid="uid://b4aq308458dbi" path="res://control.gd" id="6_5jgcl"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dmg1w"]
 bg_color = Color(0.254902, 0.254902, 0.254902, 1)
@@ -122,3 +123,29 @@ textbox_root = NodePath("../../..")
 
 [node name="DialogicNode_TypeSounds" type="AudioStreamPlayer" parent="Anchor/Panel/HBox/VBoxContainer/DialogicNode_DialogText"]
 script = ExtResource("5_sr2qw")
+
+[node name="Control" type="Control" parent="Anchor"]
+visibility_layer = 1047553
+z_index = 1000
+z_as_relative = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_5jgcl")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Anchor/Control"]
+top_level = true
+clip_children = 2
+visibility_layer = 1048575
+z_index = 1000
+z_as_relative = false
+layout_mode = 0
+offset_left = 27.0
+offset_top = 973.0
+offset_right = 220.0
+offset_bottom = 1058.0
+metadata/_edit_use_anchors_ = true

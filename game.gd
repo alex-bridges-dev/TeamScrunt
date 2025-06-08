@@ -12,9 +12,6 @@ func _ready():
 	Dialogic.start("mainMenu")
 	pass
 	
-func _process(delta):
-	pass
-
 
 # Signals a function call or set of operations based on a given string.
 # This is connected to the "Signal" timeline entry within the Dialogic plug-in.
@@ -73,7 +70,10 @@ func _updateDial(choice):
 # Leads the player to the next character interaction at random. 
 # It will not visit the same interaction twice.
 func _nextInteraction():
-	interactions[0] = 1
+	#interactions[0] = 1
+	if(Dialogic.VAR.firstInteract == false):
+		Dialogic.VAR.firstInteract = true
+		numInteract = 0
 	if (numInteract >= 7):
 		print("endGame")
 		Dialogic.start_timeline("end_screen")
@@ -82,7 +82,7 @@ func _nextInteraction():
 	var random = randi_range(1,7)
 	while (interactions[random - 1] != 0 && numInteract < 7):
 		random = randi_range(1,7)
-		print("generating new random number...")
+		print("generating new random number...") 
 		print(random)
 	if (numInteract < 7):
 		print("random number:")
@@ -131,5 +131,7 @@ func _drawGraph():
 		x += 1
 	$Control/Graph2D.grid_vertical_color = Color.WHITE
 	$Control/Graph2D.grid_horizontal_color = Color.WHITE
+	$Control/Graph2D.show_vertical_line = false
+	$Control/Graph2D.show_horizontal_line = false
 	$Control/Graph2D.visible = true
 	pass

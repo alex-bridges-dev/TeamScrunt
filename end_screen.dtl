@@ -1,7 +1,9 @@
-TestNPC: The end!
-[background arg="res://Background Images/maxresdefault.jpg" fade="0.0"]
+[background arg="res://Background Images/Black.png" fade="0.5"]
+The end!
 [wait_input]
+[background fade="0.5"]
 [signal arg="graph"]
 [wait_input]
 [signal arg="clearGraph"]
+set {mainMenu} = true
 jump mainMenu/

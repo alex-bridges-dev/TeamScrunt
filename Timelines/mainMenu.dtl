@@ -1,9 +1,14 @@
+[background arg="res://Background Images/Black.png" fade="0.5"]
+set {mainMenu} = true
 - Continue
+	set {mainMenu} = false
 	[signal arg="loadGame"]
 	Clementine: No save file found...
 	jump 
 - New Game
+	set {mainMenu} = false
 	jump Intro/
 - Exit Game
+	set {mainMenu} = false
 	[wait time="0.2"]
 	[signal arg="exitGame"]

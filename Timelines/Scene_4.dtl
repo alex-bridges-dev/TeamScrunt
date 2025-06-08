@@ -65,83 +65,83 @@ if {dial} == 1.0:
 	- Time to pay up.
 		[signal arg="red"]
 		"Pizza Courier": Well, now it's time to efficiently pay up.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- I know what you mean.
 		[signal arg="orange"]
 		"Pizza Courier": Yeah, totally. I know what you mean.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Enjoy your pizza.
 		[signal arg="yellow"]
 		"Pizza Courier": Here's your pizza. Enjoy.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 elif {dial} == 2.0:
 	- Put on some pants.
 		[signal arg="red"]
 		"Pizza Courier": Haha, okay, now go put on some pants.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Okay, bye!
 		[signal arg="orange"]
 		"Pizza Courier": Have a good night!
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Haha...
 		[signal arg="yellow"]
 		"Pizza Courier": Haha...okay...
 		"Pizza Courier": Bye.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 elif {dial} == 3.0:
 	- Thanks!
 		[signal arg="orange"]
 		"Pizza Courier": Okay, thanks!
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Enjoy.
 		[signal arg="yellow"]
 		"Pizza Courier": Have a good one. Enjoy.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Bye.
 		[signal arg="green"]
 		"Pizza Courier": Okay, bye.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 elif {dial} == 4.0:
 	- Enjoy your pizza.
 		[signal arg="yellow"]
 		"Pizza Courier": Haha, okay. Enjoy your pizza, I guess.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Sure...
 		[signal arg="green"]
 		"Pizza Courier": Yeah, sure, dude...
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- Please take your pizza.
 		[signal arg="blue"]
 		"Pizza Courier": I...um...please just take your pizza.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 elif {dial} == 5.0:
 	- Here's your pizza.
 		[signal arg="yellow"]
 		"Pizza Courier": Here's your pizza. Enjoy.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- For real?
 		[signal arg="green"]
 		"Pizza Courier": It's your pizza...the one that you ordered?
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 	- I can't look at you.
 		[signal arg="blue"]
 		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
-		Clementine: You receive $12.56.
-		set {tipTotal} += 12.56
+		Clementine: You receive $12.57.
+		set {tipTotal} += 12.57
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
 [background arg="res://Background Images/Black.png" fade="1.0"]
 [music fade="0.0" volume="0.0"]

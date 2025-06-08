@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 ]
+[gd_scene load_steps=2 format=3 uid="uid://tgsmndfdfpej"]
 
-[ext_resource type="Script" path="res://Styles/DefaultLayoutBase/default_layout_base.gd" id="1_ifsho"]
+[ext_resource type="Script" uid="uid://dkao33r4vjnnj" path="res://Styles/DefaultLayoutBase/default_layout_base.gd" id="1_ifsho"]
 
 [node name="DefaultLayoutBase" type="CanvasLayer"]
 script = ExtResource("1_ifsho")
