@@ -1,12 +1,9 @@
-<<<<<<< HEAD
 [background arg="res://Background Images/Black.png" fade="0.5"]
 The end!
 [wait_input]
 [background fade="0.5"]
-=======
 [background fade="0.0"]
 Intro: The end!
->>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 [signal arg="graph"]
 [wait_input]
 [signal arg="clearGraph"]

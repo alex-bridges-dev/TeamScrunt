@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7hjsrvgdjs02"]
+
+[ext_resource type="Script" uid="uid://cbka0ac668gvb" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://53x1wf8pkr0w" path="res://addons/graph_2d/graph_2d.gd" id="2_e2o6t"]
+
+[node name="game" type="Node2D"]
+script = ExtResource("1_80nbo")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Graph2D" type="Control" parent="Control"]
+visible = false
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+script = ExtResource("2_e2o6t")
+x_max = 14.0
+x_label = "Choices"
+y_max = 5.0
+y_label = "Submissive - Assertive"
+metadata/_custom_type_script = "uid://53x1wf8pkr0w"
