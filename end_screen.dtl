@@ -2,8 +2,6 @@
 The end!
 [wait_input]
 [background fade="0.5"]
-[background fade="0.0"]
-Intro: The end!
 [signal arg="graph"]
 [wait_input]
 [signal arg="clearGraph"]
