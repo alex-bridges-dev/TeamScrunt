@@ -1,24 +1,135 @@
-TestNPC: This is scene 6.
+[sound path="res://Sounds/SFX/door-bell-sound-99933.mp3" volume="0.0"]
+[wait time="1.0"]
+[sound path="res://Sounds/SFX/dorm-door-opening-6038.mp3" volume="0.0"]
+[background arg="res://Background Images/Door Background.png" fade="1.0"]
+[wait time="0.5"]
+[music path="res://Sounds/Music/Angry Music.ogg" fade="0.0" volume="0.0"]
+"Ill Tempered Customer": You're six minutes late!
 if {dial} < 3.0:
-	- red
+	- It happens.
 		[signal arg="red"]
-	- orange
+		"Pizza Courier": Yeah, there was traffic. It happens.
+		Clementine: The customer is outraged.
+		"Ill Tempered Customer": If you say my food will be here in twenty minutes, I expect it to be here in twenty minutes!
+		"Ill Tempered Customer": I want my money back!
+	- There was traffic.
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Sorry about that, there was traffic.
+		Clementine: The customer is unmoved.
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+	- Sorry.
 		[signal arg="yellow"]
+		"Pizza Courier": Sorry, there was traffic.
+		Clementine: The customer is unmoved
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
 elif {dial} == 3.0:
-	- orange
+	- There was traffic.
 		[signal arg="orange"]
-	- yellow
+		"Pizza Courier": Sorry about that, there was traffic.
+		Clementine: The customer is unmoved.
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+	- Sorry.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Sorry, there was traffic.
+		Clementine: The customer is unmoved
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+	- *shrug*
 		[signal arg="green"]
+		"Pizza Courier": ...Sorry, I guess.
+		Clementine: The customer hated that.
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+		"Ill Tempered Customer": Someone needs to be held responsible!
 elif {dial} > 3.0:
-	- yellow
+	- Sorry.
 		[signal arg="yellow"]
-	- green
+		"Pizza Courier": Sorry, there was traffic.
+		Clementine: The customer is unmoved
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+	- *shrug*
 		[signal arg="green"]
-	- blue
+		"Pizza Courier": ...Sorry, I guess.
+		Clementine: The customer hated that.
+		"Ill Tempered Customer": The person on the phone told me my food would be here in twenty minutes!
+		"Ill Tempered Customer": Someone needs to be held responsible!
+	- Please don't tell my boss!
 		[signal arg="blue"]
+		"Pizza Courier": I'm so sorry!
+		"Pizza Courier": Please don't tell my boss!
+		"Pizza Courier": Please, please, please!
+		Clementine: The customer is unmoved.
+		"Ill Tempered Customer": I want my money back!
+if {dial} == 1.0:
+	- Not my problem.
+		[signal arg="red"]
+		"Pizza Courier": Not my problem, buddy. Enjoy your pizza.
+		Clementine: You receive $0.
+	- Talk to my boss.
+		[signal arg="orange"]
+		"Pizza Courier": Talk to my boss, then, 'cause I'm done talking to you.
+		Clementine: You receive $0.
+	- Okay, fine.
+		[signal arg="yellow"]
+		"Pizza Courier": Fine. You can call my boss and ask for a refund.
+		Clementine: You receive $0.
+elif {dial} == 2.0:
+	- I already told you.
+		[signal arg="red"]
+		"Pizza Courier": I already told you that there was traffic. Remember?
+		Clementine: You receive $0.
+	- There was nothing I could do.
+		[signal arg="orange"]
+		"Pizza Courier": I can't help that there was traffic.
+		Clementine: You receive $0.
+	- They didn't know.
+		[signal arg="yellow"]
+		"Pizza Courier": There was a road closure. They didn't know that there would be traffic.
+		Clementine: You receive $3.14.
+		set {tipTotal} += 3.14
+elif {dial} == 3.0:
+	- There was nothing I could do.
+		[signal arg="orange"]
+		"Pizza Courier": I can't help that there was traffic.
+		Clementine: You receive $0.
+	- They didn't know.
+		[signal arg="yellow"]
+		"Pizza Courier": There was a road closure. They didn't know that there would be traffic.
+		Clementine: You receive $3.14.
+		set {tipTotal} += 3.14
+	- I said I was sorry.
+		[signal arg="green"]
+		"Pizza Courier": I already said I was sorry. What more do you want?
+		Clementine: You receive $0.
+elif {dial} == 4.0:
+	- They didn't know.
+		[signal arg="yellow"]
+		"Pizza Courier": There was a road closure. They didn't know that there would be traffic.
+		Clementine: You receive $3.14.
+		set {tipTotal} += 3.14
+	- I said I was sorry.
+		[signal arg="green"]
+		"Pizza Courier": I already said I was sorry. What more do you want?
+		Clementine: You receive $0.
+	- It's their fault.
+		[signal arg="blue"]
+		"Pizza Courier": You're right—it's their fault!
+		Clementine: You receive $0.
+elif {dial} == 5.0:
+	- Okay, talk to my boss.
+		[signal arg="yellow"]
+		"Pizza Courier": You can call my boss for a refund. Sorry again.
+		Clementine: You receive $0.
+	- Fine.
+		[signal arg="green"]
+		"Pizza Courier": Ugh, fine. Call my boss.
+		Clementine: You receive $0.
+	- Please, I'll do anything!
+		[signal arg="blue"]
+		"Pizza Courier": Please, I'll do anything! Here, take this!
+		Clementine: You lose $5.
+		set {tipTotal} -= 5.0
+[sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
+[background arg="res://Background Images/Black.png" fade="1.0"]
+[music fade="0.0" volume="0.0"]
+[wait time="2.0"]
 set {interactions} += 1.0
 [signal arg="nextInteraction"]

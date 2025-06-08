@@ -65,6 +65,7 @@ if {dial} == 1.0:
 	- Time to pay up.
 		[signal arg="red"]
 		"Pizza Courier": Well, now it's time to efficiently pay up.
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
 	- I know what you mean.
@@ -77,10 +78,25 @@ if {dial} == 1.0:
 		"Pizza Courier": Here's your pizza. Enjoy.
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- I know what you mean.
+		[signal arg="orange"]
+		"Pizza Courier": Yeah, totally. I know what you mean.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Enjoy your pizza.
+		[signal arg="yellow"]
+		"Pizza Courier": Here's your pizza. Enjoy.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 elif {dial} == 2.0:
 	- Put on some pants.
 		[signal arg="red"]
 		"Pizza Courier": Haha, okay, now go put on some pants.
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
 	- Okay, bye!
@@ -88,16 +104,31 @@ elif {dial} == 2.0:
 		"Pizza Courier": Have a good night!
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Okay, bye!
+		[signal arg="orange"]
+		"Pizza Courier": Have a good night!
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 	- Haha...
 		[signal arg="yellow"]
 		"Pizza Courier": Haha...okay...
 		"Pizza Courier": Bye.
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 elif {dial} == 3.0:
 	- Thanks!
 		[signal arg="orange"]
 		"Pizza Courier": Okay, thanks!
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
 	- Enjoy.
@@ -110,10 +141,25 @@ elif {dial} == 3.0:
 		"Pizza Courier": Okay, bye.
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Enjoy.
+		[signal arg="yellow"]
+		"Pizza Courier": Have a good one. Enjoy.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Bye.
+		[signal arg="green"]
+		"Pizza Courier": Okay, bye.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 elif {dial} == 4.0:
 	- Enjoy your pizza.
 		[signal arg="yellow"]
 		"Pizza Courier": Haha, okay. Enjoy your pizza, I guess.
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
 	- Sure...
@@ -126,10 +172,25 @@ elif {dial} == 4.0:
 		"Pizza Courier": I...um...please just take your pizza.
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Sure...
+		[signal arg="green"]
+		"Pizza Courier": Yeah, sure, dude...
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- Please take your pizza.
+		[signal arg="blue"]
+		"Pizza Courier": I...um...please just take your pizza.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 elif {dial} == 5.0:
 	- Here's your pizza.
 		[signal arg="yellow"]
 		"Pizza Courier": Here's your pizza. Enjoy.
+<<<<<<< HEAD
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
 	- For real?
@@ -142,6 +203,20 @@ elif {dial} == 5.0:
 		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
 		Clementine: You receive $12.57.
 		set {tipTotal} += 12.57
+=======
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- For real?
+		[signal arg="green"]
+		"Pizza Courier": It's your pizza...the one that you ordered?
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+	- I can't look at you.
+		[signal arg="blue"]
+		"Pizza Courier": You're not wearing any pants! Please just take your pizza.
+		Clementine: You receive $12.55.
+		set {tipTotal} += 12.55
+>>>>>>> 6f0fc32fc72a9a75c0da9dfc1e47d526e6b0228d
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
 [background arg="res://Background Images/Black.png" fade="1.0"]
 [music fade="0.0" volume="0.0"]

@@ -36,7 +36,8 @@ scene = ExtResource("5_7ji58")
 overrides = {
 "next_indicator_enabled": "false",
 "next_indicator_show_on_questions": "false",
-"text_alignment": "1"
+"text_alignment": "1",
+"typing_sounds_enabled": "false"
 }
 
 [sub_resource type="Resource" id="Resource_r2q4q"]
