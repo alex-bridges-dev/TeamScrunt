@@ -1,6 +1,6 @@
 [background arg="res://Background Images/Black.png" fade="0.5"]
 if {dial} == 1.0:
-	Intro: You end your shift with ${tipTotal} in tips. 
+	Intro: You end your shift with ${tipTotal} in tips.
 	Intro: Fed up with dealing with self-absorbed and ungrateful customers, you head back to the restaurant and tell your boss that you quit.
 	Intro: You resolve to make it on your own, no matter the consequences.
 elif {dial} > 1.0 && {dial} < 5:
@@ -10,8 +10,5 @@ elif {dial} == 5.0:
 	Intro: You end your shift with ${tipTotal} in tips.
 	Intro: The demands of the job have proven to be too much for you handle, and your boss takes notice.
 	Intro: He fires you, leaving you to fend for yourself as you try to make due.
-[background fade="0.5"]
-[signal arg="graph"]
-[wait_input]
-[signal arg="clearGraph"]
+[wait time="1.0"]
 jump mainMenu/

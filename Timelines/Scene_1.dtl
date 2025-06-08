@@ -87,17 +87,17 @@ elif {dial} == 3.0:
 	- It's not a problem.
 		[signal arg="orange"]
 		"Pizza Courier": Don't worry about it, I appreciate the tip.
-		You receive $1.37.
+		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- I'll make due...
 		[signal arg="yellow"]
 		"Pizza Courier": I'll make due...somehow.
-		You receive $1.37.
+		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 	- ...
 		[signal arg="green"]
 		"Pizza Courier": ...Enjoy your pizza.
-		You receive $1.37.
+		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 4.0:
 	- I'll make due...
@@ -116,20 +116,21 @@ elif {dial} == 4.0:
 		Clementine: You receive $1.37.
 		set {tipTotal} += 1.37
 elif {dial} == 5.0:
-	Clementine: You receive $0.
-	"Pizza Courier": I'll make due...somehow.
-	Clementine: You receive $1.37.
-	set {tipTotal} += 1.37
-- Enjoy your pizza.
-	[signal arg="green"]
-	"Pizza Courier": Enjoy your pizza, ma'am.
-	Clementine: You receive $2.37.
-	set {tipTotal} += 2.37
-- Just one?
-	[signal arg="blue"]
-	"Pizza Courier": One dollar's not going to help...
-	Clementine: You receive $2.37.
-	set {tipTotal} += 2.37
+	- No, that's alright.
+		"Pizza Courier": I'll make due...somehow.
+		Clementine: You receive $0.
+		Clementine: You receive $1.37.
+		set {tipTotal} += 1.37
+	- Enjoy your pizza.
+		[signal arg="green"]
+		"Pizza Courier": Enjoy your pizza, ma'am.
+		Clementine: You receive $2.37.
+		set {tipTotal} += 2.37
+	- Just one?
+		[signal arg="blue"]
+		"Pizza Courier": One dollar's not going to help...
+		Clementine: You receive $2.37.
+		set {tipTotal} += 2.37
 [sound path="res://Sounds/SFX/door-close-79921.mp3" volume="0.0"]
 [background arg="res://Background Images/Black.png" fade="1.0"]
 [music fade="0.0" volume="0.0"]
