@@ -10,7 +10,7 @@
 },
 &"default_portrait": "Rich Customer",
 &"description": "",
-&"display_name": "RICH CUSTOMER",
+&"display_name": "Rich Customer",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
